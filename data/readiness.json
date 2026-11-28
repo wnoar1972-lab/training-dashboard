@@ -56,12 +56,12 @@
     "recovery": {
       "score": 80,
       "status": "Recovered",
-      "top_factor": "Resting HR is 54.6 bpm, 0.8 bpm vs. the all-time baseline of 53.8 bpm.",
+      "top_factor": "Resting HR is 54.6 bpm, 0.7 bpm vs. the all-time baseline of 53.9 bpm.",
       "top_limiter": "7-day-avg sleep score is 67/100.",
       "how_to_improve": "Sleep quality is the limiter -- prioritize consistent bed/wake times and duration over the next week or two; this responds faster than most training changes.",
       "trend": "declining",
       "evidence_window_days": 28,
-      "nights_in_window": 27,
+      "nights_in_window": 28,
       "confidence": "moderate",
       "note": "HRV, body battery, and training readiness are not yet ingested from Garmin -- recovery score is based on sleep score, resting HR deviation, and SpO2 only."
     }

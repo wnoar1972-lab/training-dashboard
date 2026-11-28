@@ -2,46 +2,46 @@
   "date": "November 28, 2026",
   "overallStatus": "On Track",
   "statusColor": "green",
-  "yesterdayAnalysis": "Friday's 2,400yd pool swim delivered 31 TSS in 45 minutes at HR 125, completing the main set (4 x 200 steady) exactly as scheduled after the mid-week move from Wednesday. Distance, duration, and intensity all hit the mark\u2014this was a clean execution of a rescheduled session during Thanksgiving week.",
-  "todayRecommendation": "Today's 105-minute outdoor long ride is the week's anchor session\u2014execute the 3 x 4-minute climbs at controlled effort (not race effort), practice race-day nutrition timing, and spin easy between intervals. This session will add roughly 70-80 TSS and should close the week near target; keep the climbs disciplined and avoid pushing pace beyond the pacing target on flats.",
-  "weekProgress": "Week 2 of 20 sits at 156 of 340 TSS (46% complete) with 1 day remaining. Today's long ride and tomorrow's 7-mile long run are the planned heavy sessions\u2014this back-loaded structure is intentional, and the week will land near target if both execute as scheduled.",
-  "keyInsight": "Sleep quality is the current limiter\u20147-day average of 73/100 with three nights under 75 and one catastrophic 46-score night is dragging recovery capacity below what this training load requires.",
+  "yesterdayAnalysis": "Pool swim 2,400yd completed as scheduled in 45min with HR 125, hitting the main set of 4 x 200 steady that was moved from Wednesday. Volume and duration matched the target exactly. Heart rate was controlled and appropriate for a steady aerobic swim session.",
+  "todayRecommendation": "Long ride 105min is on deck with 3 x 4min climbs and nutrition practice. This is an outdoor session -- execute the climbs at controlled effort (not race pace), practice the every-20min fueling protocol, and keep average speed disciplined around 19mph or below on the flats. Tomorrow's 7-mile long run will complete a solid training week.",
+  "weekProgress": "Week 2 of 20 sits at 156 of 340 TSS (46% complete) with 1 day remaining. The long ride (105min) and long run (7mi) are the two biggest sessions left -- both today and tomorrow -- so this back-loaded structure is normal and the week is on pace to hit target by Sunday evening.",
+  "keyInsight": "Sleep quality is the current limiter -- 7-day average is 67/100 (recovery readiness score 80/100), with three nights at 73 or below in the past week.",
   "alerts": [
-    "Sleep score 7-day avg is 73/100\u2014readiness engine flags recovery at 80/100, and sub-75 nights (Nov 22, 25, 26) are accumulating",
-    "Turkey Trot 5K logged only 2.8mi in 21 minutes\u2014if this was intended as a full 5K race (3.1mi), the distance came up short"
+    "Sleep score averaged 67/100 over 7 days -- below the 75+ range that supports consistent training load",
+    "Two short sleep nights (Nov 25-26: 6.2h and 6.3h) during Thanksgiving week may have contributed to lower scores"
   ],
   "positives": [
-    "Perfect adherence: 6 of 6 scheduled sessions completed this week with no skips or significant modifications",
-    "Swim consistency: both pool sessions delivered exactly 2,400yd as planned, main sets executed at target effort",
-    "Tuesday's easy run held disciplined HR 145 at conversational effort over 35 minutes\u2014textbook base aerobic work"
+    "Turkey Trot 5K executed as controlled effort (2.8mi in 21min, HR 143) -- disciplined race-pace restraint on Thanksgiving morning",
+    "All scheduled sessions completed this week with no skips or significant modifications",
+    "Indoor ride on Nov 25 hit 42 TSS in 69min at HR 126 -- solid intensity work (3 x 8min intervals) despite Thanksgiving-week schedule compression"
   ],
   "recoveryScore": 6,
   "trainingLoadStatus": "Optimal",
   "evidence": [
-    "Readiness engine overall 96/100 (bike 100/100, run 100/100, recovery 80/100)",
-    "Week TSS: 156 of 340 target (46% complete) from CURRENT TRAINING STATUS",
-    "7-day sleep avg 73/100 from Garmin data",
-    "LAST 7 DAYS OF TRAINING actual vs scheduled sessions"
+    "Readiness engine overall 96/100 (bike 100/100, swim 100/100, run 100/100, recovery 80/100)",
+    "Garmin sleep data 7-day average 67/100",
+    "Week TSS 156 of 340 target (46% complete) with 1 day remaining",
+    "LAST 7 DAYS training log (all sessions completed as scheduled)"
   ],
   "confidence": {
     "level": "moderate",
-    "reason": "Strong data completeness on training execution and sleep metrics over 7 days, but no HRV, nutrition adherence log, or subjective readiness scores tracked\u2014sleep quality pattern is clear but causation (travel, stress, environmental) is unknown."
+    "reason": "Sleep data is complete and shows a clear pattern, training execution is consistent across all three disciplines, but only two weeks into the build limits longitudinal trend visibility -- HRV and detailed nutrition logs are not yet tracked."
   },
   "athlete_context_considered": [
-    "Hip history (Perthes disease)\u2014monitoring back-to-back run days and long-ride load",
-    "Active race: Oceanside 70.3 in 126 days with sub-5:45 target",
-    "Bike pacing discipline: 19.0mph target on flat course, not to be exceeded in training",
-    "Walk/run protocol: continuous running from Dec 7 build, no scheduled walks"
+    "Hip history (Perthes, right hip) -- long ride today and long run tomorrow are back-to-back load, monitoring for any mobility/pain associations",
+    "Race target IM 70.3 Oceanside 2027-04-03 (126 days out)",
+    "Bike pacing discipline (19.0mph target) -- flat course strategy requires holding back, not pushing",
+    "Run fueling protocol (every 20min) -- practice on tomorrow's 7mi run"
   ],
   "race_implications": [
-    "Bike volume is 26% ahead of 28-day plan target (282 vs 223 TSS)\u2014fitness is building well for the 2:57 bike split goal",
-    "Sleep deficit is a race-readiness risk if it persists\u2014sub-optimal recovery will eventually cap run speed and bike power ceiling",
-    "Perfect session adherence in Week 2 sets the execution discipline needed for the 12-minute Oceanside improvement goal"
+    "Swim and bike readiness are both at 100/100 -- volume and intensity are tracking well for the Oceanside 0:45 swim and 2:57 bike targets",
+    "Run readiness is 100/100, but sleep quality below 70/100 may limit recovery capacity as weekly mileage builds toward the 1:52 run target (8:33/mi continuous)",
+    "Consistent session completion in Week 2 reinforces the base-building trajectory needed for sub-5:45 at Oceanside"
   ],
   "recommended_adjustments": [
-    "Prioritize 7.5+ hours sleep tonight and Sunday night\u2014two anchor sessions (long ride today, long run tomorrow) demand full recovery capacity",
-    "Confirm Turkey Trot distance discrepancy: if 2.8mi was the full race course, no issue; if it was intended as 3.1mi, check GPS accuracy or course measurement",
-    "Hold outdoor ride pace disciplined today\u2014any segments averaging meaningfully above 19.0mph on flats are pacing errors, not fitness wins"
+    "Prioritize 7.5-8h sleep duration over the next 7 days -- two consecutive short nights (6.2h, 6.3h) pulled the weekly average down and recovery score reflects it",
+    "Execute today's long ride with strict pacing discipline on flats (19mph or below avg speed) -- any faster is a red flag for race-day bike control, not a fitness win",
+    "Practice every-20min fueling on tomorrow's 7mi run exactly as planned -- this directly addresses the IM Oregon run fade (130g carbs missing)"
   ],
   "generatedAt": "2026-11-28",
   "daysToRace": 126,
