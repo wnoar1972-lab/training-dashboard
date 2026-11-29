@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-09-29",
-    "title": "Carlsbad Running",
-    "type": "Run",
-    "disc": "run",
-    "tss": 63.0,
-    "np": 0,
-    "avgHR": 143.0,
-    "distance": 9677.1,
-    "duration": 3586.0
-  },
-  {
     "date": "2026-09-30",
     "title": "ROUVY - Avenue of the Giants | Californi",
     "type": "VirtualR",

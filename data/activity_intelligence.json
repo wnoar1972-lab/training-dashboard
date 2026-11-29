@@ -1,23 +1,5 @@
 [
   {
-    "strava_id": "19968774619",
-    "date": "2026-08-30",
-    "disc": "run",
-    "title": "Lunch Run",
-    "headline": "A tale of two halves: you crushed a negative split with a surging final mile despite mid-run fatigue",
-    "analysis": "Your 6.14-mile effort showed real mental toughness, grinding through a sluggish mile 4 (11:20 pace, well off your 9:44 average) before roaring back with an 8:30 final mile at 164 bpm. That closing kick, plus the Belmont Park sprint finish at 180 bpm max, earned you 2 PRs and a solid 155 suffer score. The 30-second negative split from first to last full mile shows you're learning to pace aggressively when it counts.",
-    "relative_effort": 155.0
-  },
-  {
-    "strava_id": "19970113197",
-    "date": "2026-08-30",
-    "disc": "other",
-    "title": "Afternoon Stand Up Paddling",
-    "headline": "Quick recovery paddle keeps your heart rate perfectly in check while working on technique",
-    "analysis": "This 11-minute SUP session kept you moving at a relaxed 31:25/mi pace\u2014significantly faster than your 30-day average of 25:47/mi for other activities\u2014while maintaining a comfortable aerobic zone with your heart rate capping at just 115 bpm. Your steady cadence of 24.7 strokes per minute and low effort score of 2.0 suggest this was exactly what recovery work should look like: active movement without taxing your system. Perfect active rest day choice that keeps you on the water without compromising your triathlon training load.",
-    "relative_effort": 2.0
-  },
-  {
     "strava_id": "19976606332",
     "date": "2026-08-31",
     "disc": "swim",
