@@ -548,5 +548,16 @@
     "avgHR": 125.0,
     "distance": 2194.6,
     "duration": 2718.0
+  },
+  {
+    "date": "2026-11-28",
+    "title": "ROUVY - Kerkgate to Ninove | Belgium",
+    "type": "VirtualR",
+    "disc": "bike",
+    "tss": 59.0,
+    "np": 0,
+    "avgHR": 121.0,
+    "distance": 45100.0,
+    "duration": 6384.0
   }
 ]

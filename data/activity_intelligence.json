@@ -799,5 +799,14 @@
     "headline": "Solid 2400-yard session with controlled effort and steady tempo work",
     "analysis": "You maintained a pace of 1:54 per 100 yards over this 45.6-minute swim, right in line with your 30-day average of 1:53 per 100 yards. Your heart rate averaged 122 bpm with a max of 149, while your stroke rate held steady at 22.8 strokes per minute, showing good technical consistency throughout. The 79 suffer score reflects a meaningful training stimulus without overreaching.",
     "relative_effort": 79.0
+  },
+  {
+    "strava_id": "21159951048",
+    "date": "2026-11-28",
+    "disc": "bike",
+    "title": "ROUVY - Kerkgate to Ninove | Belgium",
+    "headline": "Virtual tour of Belgian climbs with highly variable pacing and 12 PRs despite a low 60 RPM cadence",
+    "analysis": "Your 28-mile ROUVY ride showed dramatic pace swings from 2:07/mi to 7:29/mi, clearly following the terrain through classic Flemish climbs like Molenberg and Berendries. The standout issue: your 60 RPM average cadence is well below optimal, likely making those 400+ second climbs feel even harder. Heart rate stayed controlled at 121 bpm average until the final third, where you pushed into the high 120s and low 130s through miles 21-27, earning those segment PRs.",
+    "relative_effort": 74.0
   }
 ]
