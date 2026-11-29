@@ -548,5 +548,16 @@
     "avgHR": 121.0,
     "distance": 45100.0,
     "duration": 6384.0
+  },
+  {
+    "date": "2026-11-29",
+    "title": "Oceanside Running",
+    "type": "Run",
+    "disc": "run",
+    "tss": 66.0,
+    "np": 0,
+    "avgHR": 146.0,
+    "distance": 10313.4,
+    "duration": 3459.0
   }
 ]

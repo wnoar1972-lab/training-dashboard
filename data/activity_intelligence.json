@@ -790,5 +790,14 @@
     "headline": "Virtual tour of Belgian climbs with highly variable pacing and 12 PRs despite a low 60 RPM cadence",
     "analysis": "Your 28-mile ROUVY ride showed dramatic pace swings from 2:07/mi to 7:29/mi, clearly following the terrain through classic Flemish climbs like Molenberg and Berendries. The standout issue: your 60 RPM average cadence is well below optimal, likely making those 400+ second climbs feel even harder. Heart rate stayed controlled at 121 bpm average until the final third, where you pushed into the high 120s and low 130s through miles 21-27, earning those segment PRs.",
     "relative_effort": 74.0
+  },
+  {
+    "strava_id": "21170509813",
+    "date": "2026-11-29",
+    "disc": "run",
+    "title": "Lunch Run",
+    "headline": "A solid 6.41-mile effort with a dramatic pace shift at mile 4 that defines this lunch session",
+    "analysis": "You opened strong with miles 2-3 clicking at 8:53-8:54 pace, comfortably under your 30-day average of 9:10/mi, before mile 4's 11:11 split suggests a forced slowdown or obstacle. Heart rate held remarkably steady through that disruption (145-150 bpm across miles 4-6), showing good composure, and your cadence of 83.6 steps per minute indicates room to quicken your turnover for more efficient running. The 161 suffer score reflects genuine work at an average HR of 147 bpm despite the interrupted rhythm.",
+    "relative_effort": 161.0
   }
 ]

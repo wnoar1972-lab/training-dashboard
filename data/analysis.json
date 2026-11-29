@@ -2,47 +2,48 @@
   "date": "November 29, 2026",
   "overallStatus": "On Track",
   "statusColor": "green",
-  "yesterdayAnalysis": "Yesterday's long ride delivered 59 TSS in 1h46m (106 minutes, 1 minute over the 105-minute target) on ROUVY, meeting the scheduled duration. However, the ride was planned as outdoor with 3x4min climbs at controlled effort, and you rode indoors instead. The 15.8mph average speed is below the 19.0mph pacing target, which is appropriate for indoor trainer resistance and virtual terrain -- this is not a pacing concern since it wasn't the flat outdoor course where the 19mph discipline applies.",
-  "todayRecommendation": "Complete today's scheduled 7-mile long run at continuous easy pace, with 4x20s strides at the end and chews every 20 minutes to practice race fueling protocol. This session closes out Week 2 and brings you to 215 TSS + the run's contribution toward the 340 target.",
-  "weekProgress": "Week 2 of 20 sits at 215 of 340 TSS (63% complete) heading into today's long run. The week is tracking appropriately for a schedule that back-loads TSS to the weekend long sessions -- Mon/Tue/Wed/Thu/Fri/Sat all executed, leaving only today's run to close the week.",
-  "keyInsight": "Sleep quality dropped sharply last night (67/100, only 7.1h, SpO2 95%) after a strong mid-week recovery night (82/100, 8.6h) -- watch tonight's sleep closely as you head into Week 3's higher load.",
+  "yesterdayAnalysis": "Yesterday's long ride on ROUVY delivered 59 TSS over 1h46m (28.0mi at 15.8mph avg) -- this was indoor on the trainer as scheduled for 105 min, so the duration came in 19 minutes short. The indoor platform speed (15.8mph) doesn't translate directly to outdoor pacing targets, but the TSS and HR (121 avg) indicate a genuinely easy effort. The ride met the aerobic intention but missed the full planned duration.",
+  "todayRecommendation": "Today's 7mi long run is already complete: you logged 6.4mi in 57min (HR 146 avg, 66 TSS) -- that's 0.6mi short of the 7mi target, likely about 5-6 minutes of running. The pace was controlled and HR appropriate for an easy long run, but the distance shortfall means you're leaving aerobic base and time-on-feet work on the table. Next week, complete the full prescribed distance -- every mile in the long run matters for race readiness.",
+  "weekProgress": "Week 2 of 20 closes at 281 of 340 TSS (83% complete). You hit all seven scheduled sessions this Thanksgiving week, which is a solid consistency win. The two small duration/distance shortfalls (yesterday's ride and today's run) account for the remaining TSS gap -- not a problem in an early base week, but tighten up execution as the build progresses.",
+  "keyInsight": "You're executing the discipline of showing up for every session in a holiday week, but you're leaving 10-15% of the prescribed work undone in the long aerobic sessions -- finish what's written.",
   "alerts": [
-    "Sleep score last night: 67/100 (7.1h duration, 70min deep, 70min REM) -- below the 7-day avg of 76/100",
-    "Yesterday's long ride was scheduled outdoor with climbs but completed indoors on ROUVY -- outdoor rides with race-day positioning and nutrition practice are part of the bike fit validation and pacing discipline work"
+    "Long ride yesterday: 59 TSS in 1h46m vs. 105min scheduled (19min short)",
+    "Long run today: 6.4mi vs. 7mi scheduled (0.6mi short)"
   ],
   "positives": [
-    "Perfect execution through Saturday: all 6 scheduled sessions completed (swim, run, bike, Turkey Trot race, swim, long ride)",
-    "Turkey Trot 5K race effort was controlled (HR 143, TSS 24) as planned, not all-out -- smart pacing discipline on Thanksgiving morning",
-    "Swim volume holding steady: 2,400yd sessions on Nov 23 and Nov 27, both on target for yardage and duration (45min each)"
+    "Perfect attendance: 7 of 7 scheduled sessions completed during Thanksgiving week",
+    "Sleep rebounded strongly: 83/100 last night (8.4h) after two lighter nights",
+    "Turkey Trot 5K executed as controlled effort (HR 143, 24 TSS) -- no race-week overreach"
   ],
-  "recoveryScore": 6,
+  "recoveryScore": 7,
   "trainingLoadStatus": "Optimal",
   "evidence": [
-    "Readiness engine (overall 96/100, recovery 80/100, 7-day sleep avg 67/100)",
-    "Week 2 TSS: 215 of 340 target (63% complete)",
-    "Last 7 days training log (6 activities completed Nov 23-28)",
-    "Last 7 nights sleep scores (avg 76/100, last night 67/100)",
-    "Yesterday's bike: 1h46m duration vs 105min target, 15.8mph avg indoor"
+    "Readiness engine: overall 97/100, recovery 81/100, 7-day sleep avg 67/100",
+    "Last 7 nights sleep data from Garmin",
+    "Week 2 TSS 281 of 340 (83%) from Intervals.icu",
+    "Today's activity log: 6.4mi run, 57min, HR 146, TSS 66",
+    "Yesterday's ROUVY ride: 28.0mi, 1h46m, HR 121, TSS 59"
   ],
   "confidence": {
-    "level": "moderate",
-    "reason": "Strong data completeness (Garmin sleep, trainer power, activity logs, readiness scores) with 2 weeks into the build, but sleep quality is variable (67-83 range this week) and no HRV trend data yet to confirm adaptation vs fatigue as volume builds."
+    "level": "high",
+    "reason": "Full week of sleep, HR, TSS, and session-by-session data available; sleep score rebounded strongly last night (83/100) after two subpar nights, and training load is well within range for Week 2 base building."
   },
   "athlete_context_considered": [
-    "Hip history (Perthes, right hip) -- progressive long-run build, today is 7mi continuous",
-    "Walk/run protocol: continuous running from Dec 7 build, no scheduled walks",
-    "Bike fit completed ahead of Sacramento build -- outdoor rides validate positioning",
-    "Race fueling: chews every 20min practice (IM California lesson: fixed run fueling every 20min)"
+    "Age 54, Perthes right hip (stable, cautious load progression)",
+    "IRONMAN 70.3 Oceanside 2027-04-03 (125 days out)",
+    "Walk/run protocol: continuous running, no scheduled walks",
+    "Week 2 of 20 base build after Cabo vacation",
+    "Coaching philosophy: accurate feedback over false reassurance"
   ],
   "race_implications": [
-    "Week 2 volume on track supports the base-building phase for Oceanside 70.3 (125 days out) -- no missed sessions through Saturday is exactly what the timeline needs",
-    "Sleep inconsistency (67-83 range) will limit adaptation if it continues into higher-volume weeks -- recovery quality directly impacts run durability at the 1:52 (8:33/mi) continuous target",
-    "Indoor vs outdoor long ride substitution is workable this week, but outdoor rides with race positioning and nutrition are essential for bike pacing discipline (19.0mph flat-course target) and bike fit validation"
+    "Early base weeks set aerobic foundation for the 1:52 run target (8:33/mi continuous) -- shortchanging long runs now will show up in run endurance April 3",
+    "Consistency during holiday weeks is a proven strength; now tighten execution to complete full prescribed durations",
+    "Sleep pattern (avg 77/100 this week) is adequate but not optimal -- prioritize 8+ hours nightly as training load increases"
   ],
   "recommended_adjustments": [
-    "Prioritize 8+ hours sleep tonight and into Week 3 -- the 7-day avg of 76/100 is workable but the single-night drops to 67/100 are a red flag as TSS climbs",
-    "Return to outdoor long rides next week if weather permits -- the bike fit validation, race positioning, and flat-course pacing discipline (19.0mph) are outdoor-specific skills",
-    "Track today's run fueling execution (chews every 20min) in your log -- this is the race-day protocol and needs to become automatic before Oceanside"
+    "Next long run: complete the full prescribed distance -- set up logistics (route, hydration, timing) to finish what's written",
+    "Next long ride: if indoor on ROUVY, match the scheduled duration exactly (set a timer); if outdoor, same rule applies",
+    "Sleep: target 8h minimum nightly as Week 3 volume steps up -- the two 6.2-6.3h nights this week (Nov 25-26) pulled your 7-day average down and contributed to the 81/100 recovery score"
   ],
   "generatedAt": "2026-11-29",
   "daysToRace": 125,
