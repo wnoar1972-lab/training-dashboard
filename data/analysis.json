@@ -2,48 +2,47 @@
   "date": "November 29, 2026",
   "overallStatus": "On Track",
   "statusColor": "green",
-  "yesterdayAnalysis": "Yesterday's long ride on ROUVY delivered 59 TSS over 1h46m (28.0mi at 15.8mph avg) -- this was indoor on the trainer as scheduled for 105 min, so the duration came in 19 minutes short. The indoor platform speed (15.8mph) doesn't translate directly to outdoor pacing targets, but the TSS and HR (121 avg) indicate a genuinely easy effort. The ride met the aerobic intention but missed the full planned duration.",
-  "todayRecommendation": "Today's 7mi long run is already complete: you logged 6.4mi in 57min (HR 146 avg, 66 TSS) -- that's 0.6mi short of the 7mi target, likely about 5-6 minutes of running. The pace was controlled and HR appropriate for an easy long run, but the distance shortfall means you're leaving aerobic base and time-on-feet work on the table. Next week, complete the full prescribed distance -- every mile in the long run matters for race readiness.",
-  "weekProgress": "Week 2 of 20 closes at 281 of 340 TSS (83% complete). You hit all seven scheduled sessions this Thanksgiving week, which is a solid consistency win. The two small duration/distance shortfalls (yesterday's ride and today's run) account for the remaining TSS gap -- not a problem in an early base week, but tighten up execution as the build progresses.",
-  "keyInsight": "You're executing the discipline of showing up for every session in a holiday week, but you're leaving 10-15% of the prescribed work undone in the long aerobic sessions -- finish what's written.",
+  "yesterdayAnalysis": "Yesterday's long ride was executed indoors on ROUVY for 1h46m (106 minutes), hitting the 105-minute target. TSS 59 and HR 121 show controlled effort appropriate for a base-building aerobic ride. The indoor platform decision was correct given weather or logistics, and the duration target was met precisely.",
+  "todayRecommendation": "Today's 7-mile long run is already complete: 6.4 miles in 57 minutes (8:54/mi pace), TSS 66, HR 146. The distance came in 0.6 miles short of the 7-mile target, which is a 9% shortfall and needs to be named directly\u2014this is base-building phase and hitting full prescribed distances matters for race readiness. Pace was appropriately easy and HR was controlled. Focus on recovery now: sleep score rebounded to 83 last night, which is excellent. Next scheduled session is Monday's pool swim.",
+  "weekProgress": "Week 2 of 20 closes at 281 of 340 TSS (83% complete). With today's run done, the week finishes slightly under target by about 59 TSS. This is acceptable for a Thanksgiving-shortened week with the Turkey Trot substitution, but the pattern of indoor rides and a short long run means outdoor execution and full-distance discipline need attention heading into Week 3.",
+  "keyInsight": "Today's long run was cut 9% short of the prescribed 7 miles\u2014in a base-building phase 125 days from race day, full-distance execution on key sessions is non-negotiable for race readiness.",
   "alerts": [
-    "Long ride yesterday: 59 TSS in 1h46m vs. 105min scheduled (19min short)",
-    "Long run today: 6.4mi vs. 7mi scheduled (0.6mi short)"
+    "Long run today: 6.4mi completed vs 7.0mi scheduled (0.6mi / 9% short)",
+    "7-day avg sleep score 77/100\u2014improved from last week's 67/100 but still below optimal recovery range (85+)"
   ],
   "positives": [
-    "Perfect attendance: 7 of 7 scheduled sessions completed during Thanksgiving week",
-    "Sleep rebounded strongly: 83/100 last night (8.4h) after two lighter nights",
-    "Turkey Trot 5K executed as controlled effort (HR 143, 24 TSS) -- no race-week overreach"
+    "Sleep rebounded to 83/100 last night after several suboptimal nights\u20148.4 hours with strong REM and deep sleep",
+    "All six scheduled sessions this week completed, including controlled Turkey Trot execution",
+    "Run HR discipline strong: Turkey Trot 143 avg, easy run 145 avg, long run 146 avg\u2014all in appropriate zones"
   ],
   "recoveryScore": 7,
   "trainingLoadStatus": "Optimal",
   "evidence": [
-    "Readiness engine: overall 97/100, recovery 81/100, 7-day sleep avg 67/100",
-    "Last 7 nights sleep data from Garmin",
-    "Week 2 TSS 281 of 340 (83%) from Intervals.icu",
-    "Today's activity log: 6.4mi run, 57min, HR 146, TSS 66",
-    "Yesterday's ROUVY ride: 28.0mi, 1h46m, HR 121, TSS 59"
+    "Readiness engine: overall 97/100, recovery 81/100",
+    "Week TSS: 281 of 340 target (83%)",
+    "7-day sleep avg: 77/100, improved from prior 67/100",
+    "Today's run: 6.4mi in 57min, TSS 66, HR 146",
+    "Yesterday's ride: 1h46m duration, TSS 59, HR 121"
   ],
   "confidence": {
     "level": "high",
-    "reason": "Full week of sleep, HR, TSS, and session-by-session data available; sleep score rebounded strongly last night (83/100) after two subpar nights, and training load is well within range for Week 2 base building."
+    "reason": "Complete activity data for all seven days with HR, TSS, distance, and duration; full sleep metrics; readiness engine scores; and clear scheduled-vs-actual comparisons for every session\u2014only limitation is lack of bike power data outdoors and no nutrition logging yet."
   },
   "athlete_context_considered": [
-    "Age 54, Perthes right hip (stable, cautious load progression)",
-    "IRONMAN 70.3 Oceanside 2027-04-03 (125 days out)",
-    "Walk/run protocol: continuous running, no scheduled walks",
-    "Week 2 of 20 base build after Cabo vacation",
-    "Coaching philosophy: accurate feedback over false reassurance"
+    "54 years old, 125 days to Oceanside 70.3",
+    "Hip history (Perthes)\u2014long run distance progression matters",
+    "Continuous run protocol (no walk breaks planned)",
+    "Base-building phase (Week 2 of 20)"
   ],
   "race_implications": [
-    "Early base weeks set aerobic foundation for the 1:52 run target (8:33/mi continuous) -- shortchanging long runs now will show up in run endurance April 3",
-    "Consistency during holiday weeks is a proven strength; now tighten execution to complete full prescribed durations",
-    "Sleep pattern (avg 77/100 this week) is adequate but not optimal -- prioritize 8+ hours nightly as training load increases"
+    "Long run target is 1:52 (8:33/mi continuous)\u2014today's 8:54/mi pace is appropriate for base-building, but cutting volume short risks insufficient aerobic foundation",
+    "Oceanside run target requires consistent weekly long-run volume buildup without shortcuts\u20149% short today is a yellow flag if it becomes a pattern",
+    "Sleep trending upward (83 last night) supports the training load and recovery needed for progressive long-run distance increases"
   ],
   "recommended_adjustments": [
-    "Next long run: complete the full prescribed distance -- set up logistics (route, hydration, timing) to finish what's written",
-    "Next long ride: if indoor on ROUVY, match the scheduled duration exactly (set a timer); if outdoor, same rule applies",
-    "Sleep: target 8h minimum nightly as Week 3 volume steps up -- the two 6.2-6.3h nights this week (Nov 25-26) pulled your 7-day average down and contributed to the 81/100 recovery score"
+    "Week 3: execute the full prescribed long run distance\u2014if logistics require cutting it short, adjust the schedule in advance rather than shortchanging the target on the day",
+    "Continue prioritizing sleep duration above 7.5 hours nightly to keep recovery score trending toward 85+ range",
+    "Next long ride (Week 3): execute outdoors if possible to practice race-day bike handling and pacing discipline at the 19.0mph target"
   ],
   "generatedAt": "2026-11-29",
   "daysToRace": 125,
