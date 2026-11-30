@@ -1,23 +1,5 @@
 [
   {
-    "strava_id": "19976606332",
-    "date": "2026-08-31",
-    "disc": "swim",
-    "title": "Morning Swim",
-    "headline": "Strong 3,500-yard endurance swim at 2:08/100yd with heart rate well in check",
-    "analysis": "You covered 3,500 yards in 75 minutes, averaging 2:08 per 100 yards with heart rate steady around 109 bpm -- good aerobic control over a longer session. Relative effort of 40 reflects solid endurance volume without overreaching.",
-    "relative_effort": 40.0
-  },
-  {
-    "strava_id": "19984001594",
-    "date": "2026-08-31",
-    "disc": "run",
-    "title": "Evening Run",
-    "headline": "A tale of two halves with that middle-mile fade telling the real story",
-    "analysis": "You started right on your 30-day average pace at 9:47/mi, but that third mile ballooned to 11:18 while your heart rate actually dropped to 137 bpm\u2014a clear sign of form breakdown rather than effort. The good news? You rallied with a strong 9:24 fourth mile at 143 bpm, showing you've got the fitness to hold pace when you stay mentally engaged. Work on maintaining that focus through the middle miles and you'll see this 9:48/mi average come down consistently.",
-    "relative_effort": 79.0
-  },
-  {
     "strava_id": "20000131630",
     "date": "2026-09-01",
     "disc": "run",
