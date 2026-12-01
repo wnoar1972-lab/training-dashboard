@@ -2242,17 +2242,12 @@
         ]
       },
       "4": {
-        "rest": false,
+        "rest": true,
         "planned": [
           {
-            "disc": "bike",
-            "label": "Outdoor ride 75 min + brick",
-            "note": "intensity: 3 x 8 min at 85–90% FTP (~190–200 W), 5 min easy between · hill work moved to Sat · on the trainer for watts (Ruvy); outdoors, use HR and RPE"
-          },
-          {
-            "disc": "brick",
-            "label": "Brick run 30 min",
-            "note": "continuous · 4 x 2 min at 8:45/mi, 2 min easy between"
+            "disc": "rest",
+            "label": "Travel: work trip",
+            "note": "traveling · no workout planned · no make-up needed · any session that fits logs automatically"
           }
         ]
       },
@@ -2261,40 +2256,40 @@
         "planned": [
           {
             "disc": "rest",
-            "label": "Rest",
-            "note": "off feet"
+            "label": "Travel: work trip",
+            "note": "traveling · no workout planned · no make-up needed · any session that fits logs automatically"
           }
         ]
       },
       "6": {
-        "rest": false,
+        "rest": true,
         "planned": [
           {
-            "disc": "bike",
-            "label": "Outdoor long ride 120 min",
-            "note": "nutrition practice · outdoor · include 3 x 4 min climbs at controlled effort, easy spin down"
+            "disc": "rest",
+            "label": "Travel: work trip",
+            "note": "traveling · no workout planned · no make-up needed · any session that fits logs automatically"
           }
         ]
       },
       "0": {
-        "rest": false,
+        "rest": true,
         "planned": [
           {
-            "disc": "run",
-            "label": "Long run 8mi",
-            "note": "continuous · last 2 mi at 9:15/mi · chews every 20 min, practice race fueling"
+            "disc": "rest",
+            "label": "Travel: work trip",
+            "note": "traveling · no workout planned · no make-up needed · any session that fits logs automatically"
           }
         ]
       }
     },
     "2026-12-07": {
       "1": {
-        "rest": false,
+        "rest": true,
         "planned": [
           {
-            "disc": "swim",
-            "label": "Pool swim 2,800yd",
-            "note": "main set 10 x 100 at threshold, 15 s rest, then 4 x 50 fast"
+            "disc": "rest",
+            "label": "Travel: work trip",
+            "note": "traveling · no workout planned · no make-up needed · any session that fits logs automatically"
           }
         ]
       },
