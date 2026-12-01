@@ -2222,22 +2222,22 @@
         ]
       },
       "2": {
-        "rest": false,
+        "rest": true,
         "planned": [
           {
-            "disc": "run",
-            "label": "Easy run 40 min",
-            "note": "continuous, conversational · 6 x 20 s strides at end"
+            "disc": "rest",
+            "label": "Rest: flu",
+            "note": "sick (flu) · no training until fever-free and symptoms improving · reassess before Thu Dec 3"
           }
         ]
       },
       "3": {
-        "rest": false,
+        "rest": true,
         "planned": [
           {
-            "disc": "swim",
-            "label": "Pool swim 2,600yd",
-            "note": "main set 4 x 200 steady, 20 s rest"
+            "disc": "rest",
+            "label": "Rest: flu",
+            "note": "sick (flu) · no training until fever-free and symptoms improving · reassess before Thu Dec 3"
           }
         ]
       },
