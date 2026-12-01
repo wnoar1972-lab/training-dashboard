@@ -2232,22 +2232,27 @@
         ]
       },
       "3": {
-        "rest": true,
+        "rest": false,
         "planned": [
           {
-            "disc": "rest",
-            "label": "Rest: flu",
-            "note": "sick (flu) · no training until fever-free and symptoms improving · reassess before Thu Dec 3"
+            "disc": "swim",
+            "label": "Easy pool swim (optional)",
+            "note": "only if you feel up to it · easy only · skip if fever or symptoms · no make-up"
           }
         ]
       },
       "4": {
-        "rest": true,
+        "rest": false,
         "planned": [
           {
-            "disc": "rest",
-            "label": "Travel: work trip",
-            "note": "traveling · no workout planned · no make-up needed · any session that fits logs automatically"
+            "disc": "bike",
+            "label": "Outdoor ride 75 min + brick",
+            "note": "intensity: 3 x 8 min at 85–90% FTP (~190–200 W), 5 min easy between · hill work moved to Sat · on the trainer for watts (Ruvy); outdoors, use HR and RPE · try before leaving or on arrival · skip if travel prevents, no make-up"
+          },
+          {
+            "disc": "brick",
+            "label": "Brick run 30 min",
+            "note": "continuous · 4 x 2 min at 8:45/mi, 2 min easy between · try before leaving or on arrival · skip if travel prevents, no make-up"
           }
         ]
       },
@@ -2256,8 +2261,8 @@
         "planned": [
           {
             "disc": "rest",
-            "label": "Travel: work trip",
-            "note": "traveling · no workout planned · no make-up needed · any session that fits logs automatically"
+            "label": "Travel: optional run",
+            "note": "run if you can · no make-up needed"
           }
         ]
       },
@@ -2266,8 +2271,8 @@
         "planned": [
           {
             "disc": "rest",
-            "label": "Travel: work trip",
-            "note": "traveling · no workout planned · no make-up needed · any session that fits logs automatically"
+            "label": "Travel: optional run",
+            "note": "run if you can · no make-up needed"
           }
         ]
       },
@@ -2276,8 +2281,8 @@
         "planned": [
           {
             "disc": "rest",
-            "label": "Travel: work trip",
-            "note": "traveling · no workout planned · no make-up needed · any session that fits logs automatically"
+            "label": "Travel: optional run",
+            "note": "run if you can · no make-up needed"
           }
         ]
       }
@@ -2288,8 +2293,8 @@
         "planned": [
           {
             "disc": "rest",
-            "label": "Travel: work trip",
-            "note": "traveling · no workout planned · no make-up needed · any session that fits logs automatically"
+            "label": "Travel: optional run",
+            "note": "run if you can · no make-up needed"
           }
         ]
       },
