@@ -1,23 +1,5 @@
 [
   {
-    "strava_id": "20014239688",
-    "date": "2026-09-02",
-    "disc": "bike",
-    "title": "Afternoon Ride",
-    "headline": "Strong 45-miler with a strategic build and impressive final surge despite a mid-ride interruption",
-    "analysis": "You settled into a solid rhythm after that 7-minute warmup mile, holding steady around 3:00-3:40/mi pace through mile 40 with your heart rate controlled in the low-to-mid 120s. That 21-minute pause at mile 41 could have derailed things, but you came back focused and finished strong with miles 42-44 at 3:13-3:32 pace while pushing your HR up to 130 bpm. The progressive effort in miles 33-40 where your heart rate climbed from 135 to 137 bpm shows you're building fitness to handle harder efforts deep into long rides.",
-    "relative_effort": 148.0
-  },
-  {
-    "strava_id": "20014538525",
-    "date": "2026-09-02",
-    "disc": "run",
-    "title": "Evening Run",
-    "headline": "Solid evening effort with consistent 9:40s pacing right on your 30-day average despite elevated heart rate throughout",
-    "analysis": "You held remarkably steady splits across the first four miles (9:54 average pace) with your heart rate hovering in the mid-to-high 140s, showing good aerobic control at 146.6 bpm average. That final 0.68 mile at 6:47 pace dropped your heart rate to 144, suggesting you finished strong with gas left in the tank. The 123 relative effort score is solid work for a 4.68-miler, and your consistent Buchanan Park Loop segments (499-536 seconds) demonstrate good lap-to-lap discipline.",
-    "relative_effort": 123.0
-  },
-  {
     "strava_id": "20020693274",
     "date": "2026-09-03",
     "disc": "swim",

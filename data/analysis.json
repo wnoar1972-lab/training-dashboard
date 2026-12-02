@@ -1,11 +1,11 @@
 {
-  "date": "December 01, 2026",
+  "date": "December 02, 2026",
   "overallStatus": "On Track",
   "statusColor": "green",
   "yesterdayAnalysis": "Analysis temporarily unavailable -- check back tomorrow.",
-  "todayRecommendation": "Follow today's scheduled session: Rest: flu (sick (flu) \u00b7 no training until fever-free and symptoms improving \u00b7 reassess before Thu Dec 3).",
+  "todayRecommendation": "Follow today's scheduled session: Easy pool swim (optional) (only if you feel up to it \u00b7 easy only \u00b7 skip if fever or symptoms \u00b7 no make-up).",
   "weekProgress": "Week 3 of 20 -- 0 of 380 TSS (0% complete).",
-  "keyInsight": "123 days to IRONMAN 70.3 Oceanside.",
+  "keyInsight": "122 days to IRONMAN 70.3 Oceanside.",
   "alerts": [
     "Claude API error 404 -- see workflow logs."
   ],
@@ -25,8 +25,8 @@
   "athlete_context_considered": [],
   "race_implications": [],
   "recommended_adjustments": [],
-  "generatedAt": "2026-12-01",
-  "daysToRace": 123,
+  "generatedAt": "2026-12-02",
+  "daysToRace": 122,
   "currentWeek": 3,
   "weekPhase": "Base"
 }
