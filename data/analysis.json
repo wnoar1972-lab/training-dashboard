@@ -1,11 +1,11 @@
 {
-  "date": "December 02, 2026",
+  "date": "December 03, 2026",
   "overallStatus": "On Track",
   "statusColor": "green",
   "yesterdayAnalysis": "Analysis temporarily unavailable -- check back tomorrow.",
-  "todayRecommendation": "Follow today's scheduled session: Easy pool swim (optional) (only if you feel up to it \u00b7 easy only \u00b7 skip if fever or symptoms \u00b7 no make-up).",
+  "todayRecommendation": "Follow today's scheduled session: Outdoor ride 75 min + brick (intensity: 3 x 8 min at 85\u201390% FTP (~190\u2013200 W), 5 min easy between \u00b7 hill work moved to Sat \u00b7 on the trainer for watts (Ruvy); outdoors, use HR and RPE \u00b7 try before leaving or on arrival \u00b7 skip if travel prevents, no make-up) + Brick run 30 min (continuous \u00b7 4 x 2 min at 8:45/mi, 2 min easy between \u00b7 try before leaving or on arrival \u00b7 skip if travel prevents, no make-up).",
   "weekProgress": "Week 3 of 20 -- 0 of 380 TSS (0% complete).",
-  "keyInsight": "122 days to IRONMAN 70.3 Oceanside.",
+  "keyInsight": "121 days to IRONMAN 70.3 Oceanside.",
   "alerts": [
     "Claude API error 404 -- see workflow logs."
   ],
@@ -25,8 +25,8 @@
   "athlete_context_considered": [],
   "race_implications": [],
   "recommended_adjustments": [],
-  "generatedAt": "2026-12-02",
-  "daysToRace": 122,
+  "generatedAt": "2026-12-03",
+  "daysToRace": 121,
   "currentWeek": 3,
   "weekPhase": "Base"
 }
