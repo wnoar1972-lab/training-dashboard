@@ -13,7 +13,7 @@
     "Training is progressing",
     "Consistency is key"
   ],
-  "recoveryScore": 8,
+  "recoveryScore": 7,
   "trainingLoadStatus": "Optimal",
   "evidence": [
     "Fallback -- Claude API unavailable"
