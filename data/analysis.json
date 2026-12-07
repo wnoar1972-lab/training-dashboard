@@ -1,11 +1,11 @@
 {
-  "date": "December 06, 2026",
+  "date": "December 07, 2026",
   "overallStatus": "On Track",
   "statusColor": "green",
   "yesterdayAnalysis": "Analysis temporarily unavailable -- check back tomorrow.",
   "todayRecommendation": "Follow today's scheduled session: Travel: optional run (run if you can \u00b7 no make-up needed).",
-  "weekProgress": "Week 3 of 20 -- 0 of 380 TSS (0% complete).",
-  "keyInsight": "118 days to IRONMAN 70.3 Oceanside.",
+  "weekProgress": "Week 4 of 20 -- 0 of 420 TSS (0% complete).",
+  "keyInsight": "117 days to IRONMAN 70.3 Oceanside.",
   "alerts": [
     "Claude API error 404 -- see workflow logs."
   ],
@@ -25,8 +25,8 @@
   "athlete_context_considered": [],
   "race_implications": [],
   "recommended_adjustments": [],
-  "generatedAt": "2026-12-06",
-  "daysToRace": 118,
-  "currentWeek": 3,
-  "weekPhase": "Base"
+  "generatedAt": "2026-12-07",
+  "daysToRace": 117,
+  "currentWeek": 4,
+  "weekPhase": "Build"
 }

@@ -1,23 +1,5 @@
 [
   {
-    "strava_id": "20080115135",
-    "date": "2026-09-07",
-    "disc": "swim",
-    "title": "Lunch Swim",
-    "headline": "Big 3,800-yard swim at 2:09/100yd, the highest-effort swim of the build so far",
-    "analysis": "3,800 yards in 81.6 minutes at 2:09/100yd, with heart rate averaging 124 bpm -- notably higher than your other swims, reflecting real race-effort intensity. Relative effort of 124 makes this the hardest swim session logged this build.",
-    "relative_effort": 124.0
-  },
-  {
-    "strava_id": "20082364802",
-    "date": "2026-09-07",
-    "disc": "run",
-    "title": "Evening Run",
-    "headline": "Solid negative split effort with a strong finish despite moderate average pace",
-    "analysis": "You started conservatively at 9:48 per mile with your heart rate at 131 bpm, then really turned it on for mile 4 (9:30) and especially that final partial mile (7:16 pace equivalent) where you pushed your HR up to 151 bpm. Your overall 9:52 pace is slightly slower than your 30-day average of 9:43, but that finishing kick shows you had good control and energy management throughout. Those repeats on Buchanan Park Loop showed nice consistency, dropping from 674 to 634 seconds as you found your rhythm.",
-    "relative_effort": 75.0
-  },
-  {
     "strava_id": "20097122304",
     "date": "2026-09-08",
     "disc": "run",
