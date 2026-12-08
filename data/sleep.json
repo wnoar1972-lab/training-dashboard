@@ -2335,5 +2335,87 @@
       }
     },
     "quality": "Poor"
+  },
+  {
+    "date": "2026-12-06",
+    "score": 72,
+    "total": 6.4,
+    "deep": 99,
+    "rem": 45,
+    "spo2": 95.0,
+    "rhr": 53,
+    "stress": 24.0,
+    "contributors": {
+      "totalDuration": {
+        "value": null,
+        "rating": "Fair"
+      },
+      "stress": {
+        "value": null,
+        "rating": "Fair"
+      },
+      "awakeCount": {
+        "value": null,
+        "rating": "Fair"
+      },
+      "remPercentage": {
+        "value": 12,
+        "rating": "Fair"
+      },
+      "restlessness": {
+        "value": null,
+        "rating": "Fair"
+      },
+      "lightPercentage": {
+        "value": 63,
+        "rating": "Good"
+      },
+      "deepPercentage": {
+        "value": 26,
+        "rating": "Excellent"
+      }
+    },
+    "quality": "Fair"
+  },
+  {
+    "date": "2026-12-07",
+    "score": 67,
+    "total": 6.4,
+    "deep": 73,
+    "rem": 39,
+    "spo2": 95.0,
+    "rhr": 55,
+    "stress": 31.0,
+    "contributors": {
+      "totalDuration": {
+        "value": null,
+        "rating": "Fair"
+      },
+      "stress": {
+        "value": null,
+        "rating": "Poor"
+      },
+      "awakeCount": {
+        "value": null,
+        "rating": "Excellent"
+      },
+      "remPercentage": {
+        "value": 10,
+        "rating": "Poor"
+      },
+      "restlessness": {
+        "value": null,
+        "rating": "Excellent"
+      },
+      "lightPercentage": {
+        "value": 71,
+        "rating": "Fair"
+      },
+      "deepPercentage": {
+        "value": 19,
+        "rating": "Excellent"
+      }
+    },
+    "quality": "Fair"
   }
 ]

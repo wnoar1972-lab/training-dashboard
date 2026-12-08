@@ -8,7 +8,7 @@
   "overall_status": "On track",
   "overall_confidence": "moderate",
   "strongest_positive_factor": "bike (82/100): Race-distance exposure: longest bike session is 112.1mi (200% of race distance).",
-  "largest_limiter": "recovery (81/100): 7-day-avg sleep score is 64/100.",
+  "largest_limiter": "recovery (81/100): 7-day-avg sleep score is 65/100.",
   "next_action": "Protect recovery -- keep intensity capped until sleep score and resting HR normalize.",
   "weights_used": {
     "swim": 0.225,
@@ -56,12 +56,12 @@
     "recovery": {
       "score": 81,
       "status": "Recovered",
-      "top_factor": "Resting HR is 53.7 bpm, 0.0 bpm vs. the all-time baseline of 53.7 bpm.",
-      "top_limiter": "7-day-avg sleep score is 64/100.",
+      "top_factor": "Resting HR is 53.8 bpm, 0.1 bpm vs. the all-time baseline of 53.7 bpm.",
+      "top_limiter": "7-day-avg sleep score is 65/100.",
       "how_to_improve": "Sleep quality is the limiter -- prioritize consistent bed/wake times and duration over the next week or two; this responds faster than most training changes.",
       "trend": "declining",
       "evidence_window_days": 28,
-      "nights_in_window": 26,
+      "nights_in_window": 28,
       "confidence": "moderate",
       "note": "HRV, body battery, and training readiness are not yet ingested from Garmin -- recovery score is based on sleep score, resting HR deviation, and SpO2 only."
     }
