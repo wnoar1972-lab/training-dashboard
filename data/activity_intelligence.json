@@ -1,23 +1,5 @@
 [
   {
-    "strava_id": "20110790362",
-    "date": "2026-09-09",
-    "disc": "bike",
-    "title": "Afternoon Ride",
-    "headline": "Solid endurance builder with controlled effort across 46 miles and nearly three hours in the saddle",
-    "analysis": "You settled into a steady rhythm after an easy first mile (HR 91 bpm), then maintained remarkable consistency between 125-132 bpm for the bulk of this ride\u2014right in that aerobic sweet spot. Those two slower miles (11 and 28 at 6:53 and 7:10 respectively) suggest smart recovery valleys or terrain changes that kept your average HR at 127 bpm, well below your 152 max. At 3:29 average pace, you're tracking right on your 30-day baseline while banking serious aerobic time\u2014exactly what long ride days are for.",
-    "relative_effort": 183.0
-  },
-  {
-    "strava_id": "20111534006",
-    "date": "2026-09-09",
-    "disc": "run",
-    "title": "Evening Run",
-    "headline": "That mile 4 split tells a story\u201414:48 suggests you hit the pause button or dealt with something mid-run",
-    "analysis": "Your hour-long effort shows solid aerobic control with your average heart rate at 145.6 and a fairly consistent pace around 10:00-10:30/mi for most miles, right in your typical 9:44/mi wheelhouse. However, mile 4's dramatic 14:48 split and the repeated \"Gotta pee, gotta pee!!!\" segment efforts paint a clear picture of an unplanned pit stop. The fact you bounced back to 9:50 in mile 5 with your HR climbing to 148 shows good resilience\u2014you didn't let the interruption derail the training stimulus.",
-    "relative_effort": 156.0
-  },
-  {
     "strava_id": "20124657294",
     "date": "2026-09-10",
     "disc": "swim",
