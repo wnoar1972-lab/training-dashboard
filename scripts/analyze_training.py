@@ -383,7 +383,7 @@ def fallback_analysis(reason):
 try:
     with urllib.request.urlopen(req) as response:
         result = json.loads(response.read().decode())
-        text = result["content"][0]["text"].strip()
+        text = next(b["text"] for b in result["content"] if b.get("type") == "text").strip()
 
         if text.startswith("```"):
             text = text.split("```")[1]
