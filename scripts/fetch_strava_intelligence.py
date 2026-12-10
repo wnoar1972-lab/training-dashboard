@@ -162,7 +162,7 @@ Respond with valid JSON only, no other text, in this exact shape:
 {{"headline": "one bold sentence, no markdown formatting", "analysis": "2-3 sentences of specific analysis referencing the numbers above"}}"""
 
     payload = json.dumps({
-        "model": "claude-sonnet-4-5",
+        "model": "claude-sonnet-5-5",
         "max_tokens": 400,
         "messages": [{"role": "user", "content": prompt}]
     }).encode()

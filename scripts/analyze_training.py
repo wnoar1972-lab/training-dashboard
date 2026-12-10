@@ -335,7 +335,7 @@ Be specific and data-driven. Reference actual numbers from the data. Respond wit
 print(f"Calling Claude API for training analysis ({TODAY})...")
 
 payload = json.dumps({
-    "model": "claude-sonnet-4-5",
+    "model": "claude-sonnet-5-5",
     "max_tokens": 1400,
     "messages": [{"role": "user", "content": prompt}]
 }).encode()
