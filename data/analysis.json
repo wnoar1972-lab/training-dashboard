@@ -7,7 +7,7 @@
   "weekProgress": "Week 4 of 20 -- 47 of 420 TSS (11% complete).",
   "keyInsight": "115 days to IRONMAN 70.3 Oceanside.",
   "alerts": [
-    "Unexpected error generating analysis: 'text'"
+    "Unexpected error generating analysis: "
   ],
   "positives": [
     "Training is progressing",
@@ -20,7 +20,7 @@
   ],
   "confidence": {
     "level": "low",
-    "reason": "Unexpected error generating analysis: 'text'"
+    "reason": "Unexpected error generating analysis: "
   },
   "athlete_context_considered": [],
   "race_implications": [],
