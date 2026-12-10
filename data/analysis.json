@@ -1,54 +1,56 @@
 {
-  "date": "December 09, 2026",
+  "date": "December 10, 2026",
   "overallStatus": "Needs Attention",
   "statusColor": "yellow",
-  "yesterdayAnalysis": "Yesterday's scheduled easy run (40 min continuous with 6 x 20 s strides) was not done. The log shows a rest day with nothing recorded, so that is a skipped session. Nothing at all appears in the last 7 days apart from today's ride, which means the week before Week 4 also shows no logged training. Either that is a sync gap or you lost close to a full week of consistency, and I need to know which.",
-  "todayRecommendation": "The planned session today was the 2,800yd pool swim (6 x 200 steady, 15 s rest), and it is not in the log. Today's Rouvy ride (28.2mi, 1h35m, 17.8mph, HR 126, TSS 47) was not on the schedule, so it does not count as the swim. Do the swim later today, because swim is your lowest readiness score (68/100) and can't afford to be dropped.",
-  "weekProgress": "Week 4 of 20: 47 of 420 TSS (11%), and all of it comes from an unscheduled Rouvy ride. The Tuesday run is already missed. Reaching 420 now needs a clean Thursday brick, Saturday's 135 min ride and Sunday's 9mi run, with no more skips.",
-  "keyInsight": "Consistency is the problem this week: a skipped Tuesday run, a swim not yet done, and no other logged training in the last 7 days, all at the start of a 20-week build.",
+  "yesterdayAnalysis": "The schedule called for a 2,800yd pool swim (6 x 200 steady), but the only thing logged was a 1h35m Rouvy ride on the Oceanside GPX (28.2mi, TSS 47.0, HR 126.0). The swim was missed, not swapped for equal value, and swim is your lowest readiness area (68/100). The ride was 17.8mph, below the 19.0mph target, so there is no pacing-discipline problem. Easy aerobic volume is fine, but it was unscheduled and didn't replace the swim.",
+  "todayRecommendation": "Do the planned brick: 90 min ride with 2 x 20 min sweet spot at 88\u201393% FTP (~195\u2013205 W) on the Ruvy trainer, 5 min easy between, then the 30 min continuous run with 15 min at 8:45/mi and the rest easy. Hold the sweet spot at the top of the range rather than above it, and run the 8:45/mi segment by control. You slept 8.2h last night, so this is a good day to hit it properly.",
+  "weekProgress": "Week 4 of 20: 47 of 420 TSS (11%). It's Thursday with 3 days left, and the week is behind because scheduled sessions were missed. No Tuesday easy run is logged and the Wednesday swim didn't happen. The remaining sessions (brick, 135 min long ride, 9mi long run) must all be done as written, and even then the week will be tight against target.",
+  "keyInsight": "Two of this week's first three scheduled sessions (Tuesday run, Wednesday swim) aren't in the log, and the swim is your weakest discipline, so consistency, not fitness, is the limiter right now.",
   "alerts": [
-    "Tuesday's 40 min easy run was missed (rest day logged); do not make it up by stacking runs, given the Perthes hip guardrail.",
-    "Today's scheduled pool swim is not logged; a Rouvy ride was done instead.",
-    "Only one activity appears in the last 7 days; confirm whether this is a sync gap or missed training.",
-    "7-day avg sleep score is 65/100, with two nights at 44 (Dec 4 and Dec 5) and a 5.9h night on Dec 8."
+    "Wednesday's 2,800yd swim was not done; the ride logged instead was not a substitute",
+    "No Tuesday 40 min easy run appears in the last 7 days of training; confirm whether it was skipped or not synced",
+    "Week 4 of 20 is at 47 of 420 TSS (11%) on a Thursday; there is no slack left in the remaining sessions",
+    "Run volume this week is very low going into a 9mi Sunday long run. Build progressively and don't add pace or distance to compensate (hip guardrail)",
+    "Sleep is the readiness limiter: 7-day average of 64/100 from the sleep log, with two nights at score 44 and several nights at or under 6.4h. Last night (8.2h, score 80) was a good reset, but it needs to repeat"
   ],
   "positives": [
-    "Last night's sleep scored 80 with 8.2h duration, the best of the week.",
-    "Rouvy ride on the Oceanside GPX at 17.8mph and HR 126 was controlled, below the 19.0mph pacing target, which is the right discipline for a flat course.",
-    "Resting HR has trended down from 57 (Dec 5) to 51 (Dec 9), and the readiness engine rates bike at 79/100."
+    "Last night's sleep was 8.2h with a score of 80 and RHR 51, the best of the week",
+    "Ride HR of 126.0 at TSS 47.0 shows the aerobic work was properly easy",
+    "Readiness engine shows bike as the strongest area (78/100), with a longest ride of 112.1mi (200% of race distance)"
   ],
   "recoveryScore": 6,
   "trainingLoadStatus": "Fresh",
   "evidence": [
-    "Readiness engine (overall 76/100, swim 68, bike 79, run 74, recovery 81)",
-    "Garmin sleep (7-day avg 65/100, last 7 nights)",
-    "Intervals.icu planned vs actual (Tue run missed, Wed swim not logged)",
-    "Rouvy ride log (TSS 47, 17.8mph, HR 126)",
-    "Week TSS 47 of 420 (11%)"
+    "Readiness engine (overall 75/100; swim 68, bike 78, run 72, recovery 81)",
+    "Week TSS 47 of 420 (11%)",
+    "Garmin sleep (last 6 nights, 7-day avg score 64/100)",
+    "Yesterday's Rouvy activity vs scheduled pool swim",
+    "Last 7 days of training log (no run or swim logged)",
+    "Build week 4 of 20 schedule"
   ],
   "confidence": {
-    "level": "low",
-    "reason": "Only one activity appears in the last 7 days, which may be a sync gap, and there is no HRV, nutrition log or swim data for today to confirm what was actually done."
+    "level": "moderate",
+    "reason": "The training log shows only one activity in 7 days, which may reflect a sync gap rather than missed sessions, and HRV, nutrition logs and hip pain notes are not tracked here, so this read is limited."
   },
   "athlete_context_considered": [
-    "Active race: IRONMAN 70.3 Oceanside, 2027-04-03 (115 days away)",
-    "Perthes hip history: no run make-up stacking, progressive run load",
-    "Bike pacing target 19.0mph on a flat course",
-    "Swim is the weakest discipline (68/100) against a 0:45 ocean swim target",
-    "Continuous running with no walk breaks, per the Oceanside plan",
-    "Bike fit completed ahead of this build, with Thursday's ride a chance to check it"
+    "Active race: Oceanside 70.3 on 2027-04-03 (114 days away), sub-5:45 goal",
+    "Bike pacing target of 19.0mph on a flat course",
+    "Perthes hip history: progressive run load, track back-to-back run and long-ride associations",
+    "Continuous running protocol (no walk breaks) for Oceanside",
+    "Swim as lowest readiness area against the 0:45 ocean target",
+    "Trainer (Ruvy) for watts, since there is no road power meter"
   ],
   "race_implications": [
-    "Swim is the weakest of the three disciplines, and the 0:45 ocean target will not come from skipped pool sessions.",
-    "The sub-5:45 goal depends on weeks of consistent training, and this week has already lost a run."
+    "Swim is the weakest discipline, and skipped swims in the build are the cheapest place to lose ground against the 0:45 target",
+    "The 8:33/mi continuous run target (1:52) depends on steady, uninterrupted run weeks; a thin run week before a 9mi long run is not helpful"
   ],
   "recommended_adjustments": [
-    "Do the 2,800yd swim today and log it; if it can't happen today, do it Friday, the rest day, instead of dropping it.",
-    "Do not make up Tuesday's run. Keep Sunday's 9mi long run as scheduled to avoid an abrupt run-load jump on the right hip.",
-    "Confirm whether the Dec 3-8 data is missing from the sync, and record the reason for the missed run and the sleep drops (two nights at 44)."
+    "Reschedule the missed swim to Friday (an off-feet day) as an easy 2,800yd with the 6 x 200 set, rather than dropping it, if sleep allows",
+    "Do not make up the missed Tuesday run by adding mileage to the brick or Sunday's long run; keep the hip load progressive",
+    "Protect sleep tonight and Friday so Saturday's 135 min nutrition-practice ride and Sunday's 9mi run are both done as written; log any hip notes after Saturday and Sunday"
   ],
-  "generatedAt": "2026-12-09",
-  "daysToRace": 115,
+  "generatedAt": "2026-12-10",
+  "daysToRace": 114,
   "currentWeek": 4,
   "weekPhase": "Build"
 }
