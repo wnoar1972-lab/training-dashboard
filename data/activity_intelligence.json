@@ -673,5 +673,14 @@
     "headline": "Strong indoor 70.3 Oceanside course ride, finishing well ahead of your usual bike pace.",
     "analysis": "You covered 28.23 miles in 95.3 minutes, about 3:23/mi overall against your 30-day average of 3:41/mi, and you did it at an average heart rate of just 126.5. Your heart rate climbed steadily from 95 in mile 1 to the high 130s around miles 16-18, then settled back to roughly 127-133 through the final miles while you kept splits of 2:40 (mile 23) and 3:19 (mile 27). The slow miles at 4:35 (mile 1), 4:59 (mile 5) and 5:26 (mile 25) pulled the average down, and the 60.3 average cadence is low. Focus on a smoother, more consistent spin next time, because you clearly have the speed to hold these 2:40-3:00 splits for longer.",
     "relative_effort": 104.0
+  },
+  {
+    "strava_id": "21298195821",
+    "date": "2026-12-10",
+    "disc": "swim",
+    "title": "Morning Swim",
+    "headline": "A steady 3000-yard aerobic swim with a low heart rate and a controlled stroke.",
+    "analysis": "You covered 3000 yards in 61.8 minutes, which works out to about 2:04/100yd. That is roughly 7 seconds slower than your 30-day average of 1:57/100yd, so this read as an easy day rather than a push. Your average heart rate of 115.1 and max of 133.0 stayed low, and a relative effort of 71.0 shows real work over the full hour. A stroke rate of 21.4 strokes/min suggests a long, unhurried stroke, which is good for aerobic base. No PRs this time, but the consistency adds up, and with no split data there's no way to say whether the pace held steady.",
+    "relative_effort": 71.0
   }
 ]
