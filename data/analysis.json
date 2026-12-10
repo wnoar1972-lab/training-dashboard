@@ -3,8 +3,8 @@
   "overallStatus": "On Track",
   "statusColor": "green",
   "yesterdayAnalysis": "Analysis temporarily unavailable -- check back tomorrow.",
-  "todayRecommendation": "Follow today's scheduled session: Pool swim 2,800yd (main set 6 x 200 steady, 15 s rest).",
-  "weekProgress": "Week 4 of 20 -- 0 of 420 TSS (0% complete).",
+  "todayRecommendation": "Today's session already logged: - ROUVY - IRONMAN 70.3 Oceanside GPX (bike) | TSS: 47.0 | HR: 126.0 | Distance: 28.2mi | Duration: 1h35m | Avg speed: 17.8mph avg",
+  "weekProgress": "Week 4 of 20 -- 47 of 420 TSS (11% complete).",
   "keyInsight": "115 days to IRONMAN 70.3 Oceanside.",
   "alerts": [
     "Claude API error 404 -- see workflow logs."

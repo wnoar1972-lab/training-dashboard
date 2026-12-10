@@ -4,10 +4,10 @@
   "race_type": "half_distance_triathlon",
   "current_week": 4,
   "total_weeks": 20,
-  "overall_score": 74,
+  "overall_score": 76,
   "overall_status": "On track",
   "overall_confidence": "moderate",
-  "strongest_positive_factor": "bike (73/100): Race-distance exposure: longest bike session is 112.1mi (200% of race distance).",
+  "strongest_positive_factor": "bike (79/100): Race-distance exposure: longest bike session is 112.1mi (200% of race distance).",
   "largest_limiter": "recovery (81/100): 7-day-avg sleep score is 66/100.",
   "next_action": "Protect recovery -- keep intensity capped until sleep score and resting HR normalize.",
   "weights_used": {
@@ -30,15 +30,15 @@
       "confidence": "moderate"
     },
     "bike": {
-      "score": 73,
+      "score": 79,
       "status": "On track",
       "top_factor": "Race-distance exposure: longest bike session is 112.1mi (200% of race distance).",
-      "top_limiter": "Volume: 176 TSS in the last 28 days vs. an expected ~386 (blended across each week's own target in that window).",
-      "how_to_improve": "Volume is the limiter -- you're averaging ~1.0 bike session(s)/week over the last 28 days. Closing that gap toward what's scheduled is the fastest way to raise this score.",
+      "top_limiter": "Volume: 223 TSS in the last 28 days vs. an expected ~386 (blended across each week's own target in that window).",
+      "how_to_improve": "Volume is the limiter -- you're averaging ~1.2 bike session(s)/week over the last 28 days. Closing that gap toward what's scheduled is the fastest way to raise this score.",
       "trend": "declining",
       "evidence_window_days": 28,
-      "sessions_in_window": 4,
-      "weeks_observed": 7,
+      "sessions_in_window": 5,
+      "weeks_observed": 9,
       "confidence": "moderate"
     },
     "run": {
