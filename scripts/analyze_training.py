@@ -336,7 +336,7 @@ print(f"Calling Claude API for training analysis ({TODAY})...")
 
 payload = json.dumps({
     "model": "claude-sonnet-5-5",
-    "max_tokens": 1400,
+    "max_tokens": 4000,
     "messages": [{"role": "user", "content": prompt}]
 }).encode()
 

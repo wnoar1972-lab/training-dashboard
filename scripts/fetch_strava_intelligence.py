@@ -163,7 +163,7 @@ Respond with valid JSON only, no other text, in this exact shape:
 
     payload = json.dumps({
         "model": "claude-sonnet-5-5",
-        "max_tokens": 400,
+        "max_tokens": 1500,
         "messages": [{"role": "user", "content": prompt}]
     }).encode()
 
