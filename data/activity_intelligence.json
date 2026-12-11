@@ -673,5 +673,14 @@
     "headline": "A steady 3000-yard aerobic swim with a low heart rate and a controlled stroke.",
     "analysis": "You covered 3000 yards in 61.8 minutes, which works out to about 2:04/100yd. That is roughly 7 seconds slower than your 30-day average of 1:57/100yd, so this read as an easy day rather than a push. Your average heart rate of 115.1 and max of 133.0 stayed low, and a relative effort of 71.0 shows real work over the full hour. A stroke rate of 21.4 strokes/min suggests a long, unhurried stroke, which is good for aerobic base. No PRs this time, but the consistency adds up, and with no split data there's no way to say whether the pace held steady.",
     "relative_effort": 71.0
+  },
+  {
+    "strava_id": "21309070978",
+    "date": "2026-12-11",
+    "disc": "bike",
+    "title": "ROUVY - IRONMAN 70.3 Oceanside GPX",
+    "headline": "Controlled, low-heart-rate ride through a rolling Oceanside course, with an average HR of 120.3.",
+    "analysis": "Your 20.18 miles in 80.4 minutes works out to about 3:59/mi, a bit slower than your 30-day average of 3:43/mi. The splits swing a lot, from 1:35 in mile 11 to 9:47 in mile 2 and 7:44 in mile 13, which looks like the terrain and virtual stops and starts. Your effort stayed in check, with a max HR of only 144 and a Relative Effort of 57. Heart rate peaked at 130 on the mile 13 grind and fell to about 110 during the fast miles 16 and 17 (2:05 and 2:12). Miles 18-20 were steady at 2:51-3:01 with HR creeping from 118 to 122, so you finished consistent. Average cadence of 58.3 RPM is low, so spinning up a bit on the climbs could be a good focus for the next session.",
+    "relative_effort": 57.0
   }
 ]
