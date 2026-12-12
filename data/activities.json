@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-10-12",
-    "title": "Pool Swim",
-    "type": "Swim",
-    "disc": "swim",
-    "tss": 12.0,
-    "np": 0,
-    "avgHR": 112.0,
-    "distance": 1371.6,
-    "duration": 1774.0
-  },
-  {
     "date": "2026-10-13",
     "title": "Oceanside Running",
     "type": "Run",
