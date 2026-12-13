@@ -2,52 +2,56 @@
   "date": "December 13, 2026",
   "overallStatus": "Needs Attention",
   "statusColor": "yellow",
-  "yesterdayAnalysis": "The Saturday long ride was done on Rouvy (Oceanside GPX), not outdoors as scheduled. The main file was 2h06m against a 135 min target, with two short fragments of 6 min and 2 min. At 16.7mph, HR 125 and TSS 66 it was a controlled endurance ride, so there is no pacing issue; holding under 19.0mph is correct. The data can't confirm the 3 x 4 min climbs or the nutrition practice, and the outdoor road-feel and position work was skipped.",
-  "todayRecommendation": "Do the 9mi continuous long run with chews every 20 min as planned. Keep the early miles genuinely easy and only run the last 3mi at 8:45/mi if the hip and back feel fine. After last night's 66 sleep score (6.2h), cut it back to easy running if you feel flat.",
-  "weekProgress": "Week 4 of 20 sits at 183 of 420 TSS (44%) with only today's run left, so the week will finish well short of target. The sessions were also reshuffled. Wednesday's swim became a bike, the Thursday sweet spot and brick run became a swim, and Friday's rest day became a 1h20m ride. No run appears in this week's log before today.",
-  "keyInsight": "The weak spot this week is run exposure: the Thursday brick run and the Tuesday easy run are not in the log, and run is already your lowest readiness score (70/100) against an 8:33/mi goal.",
+  "yesterdayAnalysis": "Saturday's scheduled 135-min outdoor long ride with nutrition practice and 3 x 4 min climbs was done indoors on Rouvy instead: a main file of 2h06m, 35.3mi, 16.7mph, TSS 66, HR 125, plus two tiny fragments (6 min and 2 min). The duration roughly matches the plan and the intensity was appropriately easy. 16.7mph is below the 19.0mph target, which is fine here since the Rouvy route has terrain and holding back is correct. But I can't confirm the climbs or fueling happened, and an indoor ride doesn't test the new bike fit, outdoor handling, or real-world fueling logistics.",
+  "todayRecommendation": "Do the planned 9mi continuous long run: easy for the first 6mi, last 3mi at 8:45/mi, chews every 20 min as race-fueling practice. No run appears in this week's log, so keep the early miles truly easy and stop the 8:45 segment early if the right hip or back complains.",
+  "weekProgress": "Week 4 of 20: 183 of 420 TSS (44%) with today as the last day, so this week will finish well short of target. This is a real gap, not back-loading: the Tuesday easy run never appears in the log and the Thursday sweet-spot ride plus 30-min brick run was not done.",
+  "keyInsight": "The week's run work is essentially missing, and run is already the lowest readiness discipline (70/100) with the 8:33/mi continuous target to hit, so today's long run carries more weight than usual.",
   "alerts": [
-    "Week TSS is 183 of 420 (44%) and today's run can't close the gap; don't try to make it up next week.",
-    "Thursday's key session (2 x 20 min sweet spot + 30 min brick run) was replaced by a swim. Your brick count is still 2, and the last one was 2026-11-10.",
-    "Friday was a scheduled rest day, but you rode 1h20m (TSS 38). Follow rest days as written.",
-    "No runs appear in the last 7 days before today. Make today's 9mi a progressive build and don't force pace, given the Perthes history. Log any hip or back notes afterward as an association, not a cause.",
-    "Sleep is short: last night was 6.2h (score 66) and 6.4h and 5.9h earlier in the week. The 7-day average is 74/100 in the sleep log, while the readiness engine cites 67, so the two sources disagree."
+    "No run logged in the last 7 days until today's planned long run; Tuesday's 40-min easy run is not in the data.",
+    "Thursday's key session (2 x 20 min sweet spot + 15 min at 8:45/mi brick) was replaced by a 3000yd swim; this is the third brick of the build that did not happen this week.",
+    "Friday was scheduled as a full rest day but a Rouvy ride (20.2mi, 1h20m, TSS 38) was logged, so the rest day was not honored.",
+    "Today's 9mi long run follows a week with no running. Per the hip guardrail, avoid abrupt run-load jumps and log any hip or back symptoms (an association to track, not a proven cause).",
+    "Last night's sleep was 66 score / 6.2h, the lowest in the last 6 nights apart from 67 on Dec 7.",
+    "Readiness engine cites a 7-day sleep average of 67/100, but the nightly data above averages 74/100; the two don't match."
   ],
   "positives": [
-    "Bike readiness is 82/100, and the longest bike session is 112.1mi (200% of race distance).",
-    "Bike speeds on Rouvy (15.1 to 17.8mph) stayed below the 19.0mph target, so there is no pacing-discipline problem.",
-    "The 3000yd pool swim (TSS 31) exceeded the 2,800yd swim that was scheduled, and the night after it brought an 8.0h, 86-score sleep."
+    "Bike is the strongest area (readiness 82/100), with the longest bike session at 112.1mi (200% of race distance).",
+    "Saturday's ride was kept easy (HR 125, 16.7mph), well under the 19.0mph pacing ceiling, which is the right discipline for a long ride.",
+    "Sleep metrics are stable: resting HR 51-55, SpO2 92-95% with no nights below 92%, and an 86 sleep score on Dec 11.",
+    "Swim volume held up with a 3000yd session on Thursday, above the 2,800yd scheduled for Wednesday."
   ],
   "recoveryScore": 6,
   "trainingLoadStatus": "Fresh",
   "evidence": [
-    "Readiness engine (overall 77, run 70, bike 82, recovery 80)",
-    "Week 4 TSS 183 of 420 (44%)",
-    "Intervals.icu planned vs actual, Dec 9-12",
-    "Garmin sleep, last 7 nights",
-    "Race countdown: 111 days to Oceanside"
+    "Readiness engine (overall 77/100; swim 75, bike 82, run 70, recovery 80)",
+    "Intervals.icu planned vs actual (last 7 days of activities)",
+    "Week TSS 183 of 420 (44%)",
+    "Garmin sleep (last 6 nights: score, duration, RHR, SpO2)",
+    "Bike pacing target 19.0mph vs Rouvy avg speeds",
+    "Athlete profile (Perthes guardrails, Oceanside targets)"
   ],
   "confidence": {
     "level": "moderate",
-    "reason": "Planned vs actual sessions and 7 nights of sleep are available, but run history isn't visible in the last 7 days, the sleep averages conflict (74 vs 67), and there is no HRV, hip-symptom log, or nutrition log to confirm how the Saturday ride and fueling went."
+    "reason": "Activity and sleep data are complete for the past week, but there is no run history shown for this week, no nutrition log, no HRV, no hip/back symptom notes, and the readiness sleep average (67) conflicts with the raw nightly average (74)."
   },
   "athlete_context_considered": [
-    "Perthes (right hip): progressive run load, track hip and back notes",
-    "Oceanside 70.3 on 2027-04-03: 8:33/mi continuous, no walks",
-    "Bike pacing target 19.0mph, flat course",
-    "Fueling lesson: chews every 20 min on the run",
-    "Bike fit completed ahead of the build",
-    "TRT is clinician-managed (no change implied)"
+    "Perthes disease, right hip: progressive run-load guardrail and symptom tracking",
+    "Active race: IRONMAN 70.3 Oceanside, 111 days away, sub-5:45 goal",
+    "Run target 8:33/mi continuous, no walk breaks",
+    "Bike pacing discipline: 19.0mph target, hold back in training",
+    "Completed bike fit: outdoor riding is needed to validate it",
+    "Run fueling every 20 min as a carried-forward fix",
+    "Week 4 of 20 build"
   ],
   "race_implications": [
-    "Run is the main gap to the sub-5:45 goal. Last year's 9:09/mi needs to drop to 8:33/mi, and that takes consistent run frequency, which this week did not provide.",
-    "Skipping the brick run means fewer reps of running off the bike, which is where the Oregon run faded.",
-    "Bike fitness looks race-ready, so protect run progression rather than adding more bike volume."
+    "The 1:52 continuous run (8:33/mi) requires consistent run frequency; a week with no runs works against the weakest discipline.",
+    "Chews every 20 min today is the direct rehearsal for the Oceanside run fueling fix.",
+    "Bike fitness is not the limiter; the risk is run-specific durability and consistency."
   ],
   "recommended_adjustments": [
-    "Run the full 9mi today with chews every 20 min and log hip, back and foot notes right after. If the longest recent run was well short of 9mi, cap the 8:45/mi segment at what feels controlled.",
-    "Next week, do the sweet spot + 30 min brick run as scheduled, and don't swap key sessions for easier ones unless you're ill or hurt.",
-    "Treat Friday as a true rest day, and aim for 7.5h+ of sleep on the nights before the long ride and long run."
+    "Run today as planned but cap effort if the hip or back flags; log any pain or mobility notes right after.",
+    "Next week, protect the Tuesday run and the Thursday brick as non-negotiable, and keep Friday a true off-feet rest day.",
+    "Do the next long ride outdoors so the climbs, fueling and bike fit are tested in real conditions rather than on Rouvy."
   ],
   "generatedAt": "2026-12-13",
   "daysToRace": 111,
