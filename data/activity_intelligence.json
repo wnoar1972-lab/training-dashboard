@@ -673,5 +673,14 @@
     "headline": "Controlled, low-heart-rate ride through a rolling Oceanside course, with an average HR of 120.3.",
     "analysis": "Your 20.18 miles in 80.4 minutes works out to about 3:59/mi, a bit slower than your 30-day average of 3:43/mi. The splits swing a lot, from 1:35 in mile 11 to 9:47 in mile 2 and 7:44 in mile 13, which looks like the terrain and virtual stops and starts. Your effort stayed in check, with a max HR of only 144 and a Relative Effort of 57. Heart rate peaked at 130 on the mile 13 grind and fell to about 110 during the fast miles 16 and 17 (2:05 and 2:12). Miles 18-20 were steady at 2:51-3:01 with HR creeping from 118 to 122, so you finished consistent. Average cadence of 58.3 RPM is low, so spinning up a bit on the climbs could be a good focus for the next session.",
     "relative_effort": 57.0
+  },
+  {
+    "strava_id": "21323840759",
+    "date": "2026-12-12",
+    "disc": "bike",
+    "title": "ROUVY - IRONMAN 70.3 Oceanside GPX",
+    "headline": "Steady aerobic ride through the Oceanside course, 35.3 miles at a pace well ahead of your 4:10/mi norm.",
+    "analysis": "Your 126.6 minutes of moving time works out to roughly 3:35/mi, comfortably faster than your 30-day average of 4:10/mi. Your average heart rate stayed low at 124.8 (max 150.0), and the effort peaked in the middle of the ride: mile 16 averaged 140.0 at a 3:11 pace, while the quick miles 4 (2:33) and 7 (2:32) cost only about 122-124. That efficiency shows in a Relative Effort of 121. The slower splits, like mile 25 (5:42) and mile 30 (9:47), look like coasting or pauses and pulled your 58.3 average cadence down, so keeping the pedals turning at race pace is the next thing to work on.",
+    "relative_effort": 121.0
   }
 ]
