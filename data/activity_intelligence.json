@@ -664,5 +664,14 @@
     "headline": "Steady aerobic ride through the Oceanside course, 35.3 miles at a pace well ahead of your 4:10/mi norm.",
     "analysis": "Your 126.6 minutes of moving time works out to roughly 3:35/mi, comfortably faster than your 30-day average of 4:10/mi. Your average heart rate stayed low at 124.8 (max 150.0), and the effort peaked in the middle of the ride: mile 16 averaged 140.0 at a 3:11 pace, while the quick miles 4 (2:33) and 7 (2:32) cost only about 122-124. That efficiency shows in a Relative Effort of 121. The slower splits, like mile 25 (5:42) and mile 30 (9:47), look like coasting or pauses and pulled your 58.3 average cadence down, so keeping the pedals turning at race pace is the next thing to work on.",
     "relative_effort": 121.0
+  },
+  {
+    "strava_id": "21335436338",
+    "date": "2026-12-13",
+    "disc": "run",
+    "title": "Morning Run",
+    "headline": "Steady 9.03-mile long run with a big aerobic effort of 256 relative effort",
+    "analysis": "You held a very even 10:14-10:29/mi through miles 1-4 while heart rate eased up from 112 to about 147, a smart warm-up that kept you well off your 30-day average pace of 9:13/mi. Mile 5 stands out at 15:01/mi with HR holding near 146, which looks like a stop or walk break, and you rebuilt right away with 10:54 and 10:29 for miles 6-7. Heart rate kept climbing to about 161 by miles 8-9 at 10:24 and 10:52, showing real cardiac drift late in a 95.2-minute effort, so fueling and hydration are worth watching on runs this long.",
+    "relative_effort": 256.0
   }
 ]
