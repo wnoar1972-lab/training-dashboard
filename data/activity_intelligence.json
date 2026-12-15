@@ -664,5 +664,14 @@
     "headline": "A 3000-yard aerobic grind that kept the effort low and the volume high.",
     "analysis": "Your 63.3 minutes works out to roughly 2:07/100yd, about 8 seconds slower than your 1:59/100yd 30-day average. With an average heart rate of 110 and a max of only 132, that looks like a deliberate easy session, not a lapse in fitness. A 22 strokes/min stroke rate suggests long, relaxed strokes, and the Relative Effort of 47 shows you built endurance without much fatigue. There's no split data, so I can't say how the pace varied, but this kind of swim should help you absorb harder training.",
     "relative_effort": 47.0
+  },
+  {
+    "strava_id": "21355446329",
+    "date": "2026-12-15",
+    "disc": "bike",
+    "title": "ROUVY - Challenge Kaiserwinkl-Walchsee 42km | Austria",
+    "headline": "Rolling Kaiserwinkl-Walchsee course ridden at a 3:58/mi average, faster than your 30-day 4:13/mi, with heart rate staying low.",
+    "analysis": "Over 26.33 miles in 104.6 minutes, your average heart rate was 115.4 and your max was only 138, which kept relative effort at 53. The climbs are where the effort showed: miles 4, 7, 20 and 21 slowed to 7:15, 7:20, 8:55 and 7:48 min/mi, and heart rate peaked at an average of 126.6 in mile 21. The Kranzach climb (516s) and Schwent Climb (483s) were the longest efforts. You recovered well afterward, with miles 18 and 19 at 2:24 and 2:16 min/mi and heart rate settling back to 111.2 in mile 19. With cadence averaging 55.3 rpm, there is room to work on steady pedaling on the flatter sections.",
+    "relative_effort": 53.0
   }
 ]

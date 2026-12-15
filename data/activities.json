@@ -460,5 +460,16 @@
     "avgHR": 111.0,
     "distance": 2743.2,
     "duration": 3787.0
+  },
+  {
+    "date": "2026-12-15",
+    "title": "ROUVY - Challenge Kaiserwinkl-Walchsee 4",
+    "type": "VirtualR",
+    "disc": "bike",
+    "tss": 52.0,
+    "np": 0,
+    "avgHR": 115.0,
+    "distance": 42376.1,
+    "duration": 6277.0
   }
 ]
