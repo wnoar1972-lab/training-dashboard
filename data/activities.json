@@ -449,5 +449,16 @@
     "avgHR": 146.0,
     "distance": 14537.8,
     "duration": 5703.0
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Pool Swim",
+    "type": "Swim",
+    "disc": "swim",
+    "tss": 26.0,
+    "np": 0,
+    "avgHR": 111.0,
+    "distance": 2743.2,
+    "duration": 3787.0
   }
 ]

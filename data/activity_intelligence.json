@@ -1,14 +1,5 @@
 [
   {
-    "strava_id": "20193774831",
-    "date": "2026-09-15",
-    "disc": "swim",
-    "title": "Afternoon Swim",
-    "headline": "Solid aerobic base work with over 4000 yards at controlled intensity",
-    "analysis": "You logged 4025 yards in 87.6 minutes, working at a relaxed pace compared to your 30-day average of 2:11/100yd while keeping your heart rate impressively steady at 107 bpm average. The relatively low suffer score of 48 and max heart rate of just 121 bpm suggest this was quality aerobic conditioning work, building endurance without overstressing the system. This kind of volume at controlled effort is exactly what builds the foundation for faster work down the line.",
-    "relative_effort": 48.0
-  },
-  {
     "strava_id": "20208004159",
     "date": "2026-09-16",
     "disc": "bike",
@@ -664,5 +655,14 @@
     "headline": "Steady 9.03-mile long run with a big aerobic effort of 256 relative effort",
     "analysis": "You held a very even 10:14-10:29/mi through miles 1-4 while heart rate eased up from 112 to about 147, a smart warm-up that kept you well off your 30-day average pace of 9:13/mi. Mile 5 stands out at 15:01/mi with HR holding near 146, which looks like a stop or walk break, and you rebuilt right away with 10:54 and 10:29 for miles 6-7. Heart rate kept climbing to about 161 by miles 8-9 at 10:24 and 10:52, showing real cardiac drift late in a 95.2-minute effort, so fueling and hydration are worth watching on runs this long.",
     "relative_effort": 256.0
+  },
+  {
+    "strava_id": "21349357865",
+    "date": "2026-12-14",
+    "disc": "swim",
+    "title": "Afternoon Swim",
+    "headline": "A 3000-yard aerobic grind that kept the effort low and the volume high.",
+    "analysis": "Your 63.3 minutes works out to roughly 2:07/100yd, about 8 seconds slower than your 1:59/100yd 30-day average. With an average heart rate of 110 and a max of only 132, that looks like a deliberate easy session, not a lapse in fitness. A 22 strokes/min stroke rate suggests long, relaxed strokes, and the Relative Effort of 47 shows you built endurance without much fatigue. There's no split data, so I can't say how the pace varied, but this kind of swim should help you absorb harder training.",
+    "relative_effort": 47.0
   }
 ]
