@@ -1,30 +1,56 @@
 {
   "date": "December 15, 2026",
-  "overallStatus": "On Track",
-  "statusColor": "green",
-  "yesterdayAnalysis": "Analysis temporarily unavailable -- check back tomorrow.",
-  "todayRecommendation": "Follow today's scheduled session: Easy run 45 min (continuous, conversational \u00b7 6 x 20 s strides at end).",
-  "weekProgress": "Week 5 of 20 -- 26 of 450 TSS (6% complete).",
-  "keyInsight": "109 days to IRONMAN 70.3 Oceanside.",
+  "overallStatus": "Needs Attention",
+  "statusColor": "yellow",
+  "yesterdayAnalysis": "The 3,000yd pool swim in 1h03m matches the scheduled 3,000yd, so volume was hit. TSS was 26 and HR 111, which is controlled and aerobic. I can't verify from this data that the 10 x 100 threshold set and the 4 x 50 fast were actually executed at intensity, and the low HR suggests it may have been closer to steady than threshold. It was a fine maintenance swim, not a standout one.",
+  "todayRecommendation": "Do the planned 45 min continuous easy run, truly conversational, then finish with 6 x 20 s strides, relaxed and not sprinted. Check the right hip and low back during the run, since this follows Sunday's 9mi long run (TSS 113) and Saturday's long ride, and log any notes.",
+  "weekProgress": "Week 5 of 20: 26 of 450 TSS (6%), which is normal for a Tuesday with only Monday's swim done and nothing skipped yet. The real test is Thursday's 90 min ride plus brick and the weekend's 150 min ride and 10mi long run.",
+  "keyInsight": "Last week's brick run was dropped (Thursday was a swim only), and with the run as your lowest readiness area (74/100), you can't keep skipping run-off-the-bike work.",
   "alerts": [
-    "Unexpected error generating analysis: Unterminated string starting at: line 47 column 5 (char 4511)"
+    "Dec 10 brick run (30 min, 15 min at 8:45/mi) was not done; the schedule shifted, with a 1h35m ride on Dec 9 and a swim on Dec 10. Only 2 bricks are logged in the build (Oct 18, Nov 10).",
+    "Dec 12 long ride was scheduled outdoor but was done on ROUVY (16.7mph avg, 2h06m main file plus two short fragments). That gives no outdoor handling, no real climbing practice, and unverified nutrition practice.",
+    "Dec 11 was scheduled as rest (off feet) but a 1h20m ROUVY ride (TSS 38) was logged. This is a small discipline issue, and it matters more as load builds.",
+    "Sleep is inconsistent: Dec 14 scored 51 (6.3h, 0 min REM) and Dec 12 scored 66 (6.2h). The readiness engine lists sleep as the biggest limiter (7-day average 67), while the sleep log shows a 73 average.",
+    "Dec 15 SpO2 reading of 0% is a sensor error; ignore it."
   ],
   "positives": [
-    "Training is progressing",
-    "Consistency is key"
+    "Sunday's 9mi long run was completed as scheduled (1h35m, HR 146) the day after a long ride, with no hip issue noted in the data.",
+    "Resting HR was 49 this morning, the lowest of the week, on a 7.2h night with a 75 sleep score.",
+    "All bike speeds (15.1-17.8mph) sat below the 19.0mph target, so there are no pacing-discipline concerns."
   ],
-  "recoveryScore": 8,
+  "recoveryScore": 7,
   "trainingLoadStatus": "Optimal",
   "evidence": [
-    "Fallback -- Claude API unavailable"
+    "Readiness engine (overall 79/100, run 74/100, recovery 81/100)",
+    "Week TSS 26 of 450 (6%)",
+    "Garmin sleep, last 7 nights",
+    "Planned vs actual, Dec 9-14",
+    "Brick log (2 completed: Oct 18, Nov 10)",
+    "Bike avg speed vs 19.0mph target"
   ],
   "confidence": {
-    "level": "low",
-    "reason": "Unexpected error generating analysis: Unterminated string starting at: line 47 column 5 (char 4511)"
+    "level": "moderate",
+    "reason": "Planned-vs-actual, TSS, and sleep data are complete for the week, but there is no HRV, no nutrition log, no hip or pain notes, and no interval or pace detail for the swim or run sets, and the sleep averages disagree (67 vs 73)."
   },
-  "athlete_context_considered": [],
-  "race_implications": [],
-  "recommended_adjustments": [],
+  "athlete_context_considered": [
+    "Perthes disease, right hip: back-to-back long ride and long run (an association to watch, not a proven cause)",
+    "Progressive long-run build (9mi to 10mi) with no abrupt jumps",
+    "Active race: IRONMAN 70.3 Oceanside, 109 days away",
+    "Continuous running, no walk breaks, 8:33/mi target",
+    "Bike pacing target of 19.0mph with no power meter on the road bike",
+    "Bike fit completed ahead of the build",
+    "Fueling practice every 20 min"
+  ],
+  "race_implications": [
+    "The sub-5:45 goal depends on holding 8:33/mi continuous off the bike, and brick exposure is how you build that; two bricks in the build is thin.",
+    "Skipping outdoor long rides and running them on ROUVY leaves road handling and race-fueling execution under-tested.",
+    "Weak sleep is the biggest recovery limiter, and it will matter more as weekly load rises."
+  ],
+  "recommended_adjustments": [
+    "Do not skip Thursday's brick: complete the 90 min ride and the 35 min brick run, with 20 min at 8:45/mi.",
+    "Ride Saturday's 150 min outdoors with the 3 x 4 min climbs, using HR and RPE to stay at or below 19.0mph effort and practice nutrition.",
+    "Protect sleep this week, especially the nights before Thursday and Saturday, and treat scheduled rest days as true rest."
+  ],
   "generatedAt": "2026-12-15",
   "daysToRace": 109,
   "currentWeek": 5,
