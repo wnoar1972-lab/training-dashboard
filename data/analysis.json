@@ -7,7 +7,7 @@
   "weekProgress": "Week 5 of 20 -- 144 of 450 TSS (32% complete).",
   "keyInsight": "108 days to IRONMAN 70.3 Oceanside.",
   "alerts": [
-    "Unexpected error generating analysis: Unterminated string starting at: line 18 column 5 (char 2442)"
+    "Unexpected error generating analysis: Unterminated string starting at: line 26 column 5 (char 3411)"
   ],
   "positives": [
     "Training is progressing",
@@ -20,7 +20,7 @@
   ],
   "confidence": {
     "level": "low",
-    "reason": "Unexpected error generating analysis: Unterminated string starting at: line 18 column 5 (char 2442)"
+    "reason": "Unexpected error generating analysis: Unterminated string starting at: line 26 column 5 (char 3411)"
   },
   "athlete_context_considered": [],
   "race_implications": [],
