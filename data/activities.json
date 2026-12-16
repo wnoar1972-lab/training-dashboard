@@ -463,6 +463,17 @@
   },
   {
     "date": "2026-12-15",
+    "title": "Carlsbad Running",
+    "type": "Run",
+    "disc": "run",
+    "tss": 41.0,
+    "np": 0,
+    "avgHR": 136.0,
+    "distance": 7375.9,
+    "duration": 2642.0
+  },
+  {
+    "date": "2026-12-15",
     "title": "ROUVY - Challenge Kaiserwinkl-Walchsee 4",
     "type": "VirtualR",
     "disc": "bike",

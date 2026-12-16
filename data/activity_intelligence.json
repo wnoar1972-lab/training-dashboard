@@ -673,5 +673,14 @@
     "headline": "Rolling Kaiserwinkl-Walchsee course ridden at a 3:58/mi average, faster than your 30-day 4:13/mi, with heart rate staying low.",
     "analysis": "Over 26.33 miles in 104.6 minutes, your average heart rate was 115.4 and your max was only 138, which kept relative effort at 53. The climbs are where the effort showed: miles 4, 7, 20 and 21 slowed to 7:15, 7:20, 8:55 and 7:48 min/mi, and heart rate peaked at an average of 126.6 in mile 21. The Kranzach climb (516s) and Schwent Climb (483s) were the longest efforts. You recovered well afterward, with miles 18 and 19 at 2:24 and 2:16 min/mi and heart rate settling back to 111.2 in mile 19. With cadence averaging 55.3 rpm, there is room to work on steady pedaling on the flatter sections.",
     "relative_effort": 53.0
+  },
+  {
+    "strava_id": "21362045868",
+    "date": "2026-12-15",
+    "disc": "run",
+    "title": "Evening Run",
+    "headline": "You saved your fastest mile for last, finishing at 8:33/mi with your heart rate coming down.",
+    "analysis": "The first four miles ran between 11:06 and 12:18 per mile, with heart rate climbing from 132 in mile 1 to a peak of 145 in mile 3. Mile 5 then dropped to 8:33 at just 128 average HR, about 43 seconds per mile quicker than your 30-day average of 9:16/mi, and the 253s \"Sprint to the finish line!\" segment shows the same kick. With a relative effort of 82, an average HR of 138.5 and a max of 158, this was a steady aerobic session with a smart, controlled surge at the end.",
+    "relative_effort": 82.0
   }
 ]
