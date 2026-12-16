@@ -1,13 +1,13 @@
 {
-  "date": "December 15, 2026",
+  "date": "December 16, 2026",
   "overallStatus": "On Track",
   "statusColor": "green",
   "yesterdayAnalysis": "Analysis temporarily unavailable -- check back tomorrow.",
-  "todayRecommendation": "Today's session already logged: - Carlsbad Running (run) | TSS: 41.0 | HR: 136.0 | Distance: 4.6mi | Duration: 44min\n- ROUVY - Challenge Kaiserwinkl-Walchsee 4 (bike) | TSS: 52.0 | HR: 115.0 | Distance: 26.3mi | Duration: 1h44m | Avg speed: 15.1mph avg",
+  "todayRecommendation": "Follow today's scheduled session: Pool swim 3,000yd (main set 6 x 200 steady, 15 s rest).",
   "weekProgress": "Week 5 of 20 -- 119 of 450 TSS (26% complete).",
-  "keyInsight": "109 days to IRONMAN 70.3 Oceanside.",
+  "keyInsight": "108 days to IRONMAN 70.3 Oceanside.",
   "alerts": [
-    "Unexpected error generating analysis: Unterminated string starting at: line 32 column 15 (char 3006)"
+    "Unexpected error generating analysis: Unterminated string starting at: line 5 column 24 (char 121)"
   ],
   "positives": [
     "Training is progressing",
@@ -20,13 +20,13 @@
   ],
   "confidence": {
     "level": "low",
-    "reason": "Unexpected error generating analysis: Unterminated string starting at: line 32 column 15 (char 3006)"
+    "reason": "Unexpected error generating analysis: Unterminated string starting at: line 5 column 24 (char 121)"
   },
   "athlete_context_considered": [],
   "race_implications": [],
   "recommended_adjustments": [],
-  "generatedAt": "2026-12-15",
-  "daysToRace": 109,
+  "generatedAt": "2026-12-16",
+  "daysToRace": 108,
   "currentWeek": 5,
   "weekPhase": "Build"
 }

@@ -1,16 +1,16 @@
 {
   "overall": {
-    "lastUpdated": "December 15, 2026",
-    "totalActs": 44,
+    "lastUpdated": "December 16, 2026",
+    "totalActs": 43,
     "avgBikeNP": 0,
     "currentWeek": 5,
     "weeksComplete": 3,
-    "daysToRace": 109,
-    "totalSwimTSS": 191,
+    "daysToRace": 108,
+    "totalSwimTSS": 183,
     "totalBikeTSS": 842,
     "totalRunTSS": 993,
     "totalBikeSessions": 16,
-    "totalSwimSessions": 9,
+    "totalSwimSessions": 8,
     "totalRunSessions": 16
   },
   "weeks": [
