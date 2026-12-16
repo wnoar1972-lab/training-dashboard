@@ -391,7 +391,7 @@ try:
                 text = text[4:]
         text = text.strip()
 
-        analysis = json.loads(text)
+        analysis = json.loads(text, strict=False)
         analysis["generatedAt"] = TODAY.strftime("%Y-%m-%d")
         analysis["daysToRace"]  = overall.get("daysToRace", None)
         analysis["currentWeek"] = current_week

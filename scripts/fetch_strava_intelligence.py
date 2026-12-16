@@ -184,7 +184,7 @@ Respond with valid JSON only, no other text, in this exact shape:
             text = text.split("```")[1]
             if text.startswith("json"):
                 text = text[4:]
-        return json.loads(text.strip())
+        return json.loads(text.strip(), strict=False)
 
 
 new_entries = []
