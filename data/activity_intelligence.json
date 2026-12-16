@@ -664,5 +664,14 @@
     "headline": "You saved your fastest mile for last, finishing at 8:33/mi with your heart rate coming down.",
     "analysis": "The first four miles ran between 11:06 and 12:18 per mile, with heart rate climbing from 132 in mile 1 to a peak of 145 in mile 3. Mile 5 then dropped to 8:33 at just 128 average HR, about 43 seconds per mile quicker than your 30-day average of 9:16/mi, and the 253s \"Sprint to the finish line!\" segment shows the same kick. With a relative effort of 82, an average HR of 138.5 and a max of 158, this was a steady aerobic session with a smart, controlled surge at the end.",
     "relative_effort": 82.0
+  },
+  {
+    "strava_id": "21367210308",
+    "date": "2026-12-16",
+    "disc": "swim",
+    "title": "Morning Swim",
+    "headline": "A steady, low-intensity 3000 yards that built aerobic base without taxing the system.",
+    "analysis": "Your 3000 yards in 63.8 minutes works out to roughly 2:08/100yd, about 7 seconds slower than your 30-day average of 2:01/100yd. Your heart rate stayed controlled, averaging 112 and peaking at just 121, and your Relative Effort of 45 shows this was a light day. A stroke rate of 20.5 strokes/min is relaxed, so there is room to raise your turnover on a day when you want to chase pace. No PRs here, but a session like this is useful recovery volume between harder efforts.",
+    "relative_effort": 45.0
   }
 ]

@@ -1,55 +1,30 @@
 {
   "date": "December 16, 2026",
-  "overallStatus": "Needs Attention",
-  "statusColor": "yellow",
-  "yesterdayAnalysis": "The easy run was done as scheduled: 4.6mi in 44min against a 45 min target, HR 136 and TSS 41. That is a clean aerobic session, though I can't verify the 6 x 20 s strides from the data. The 26.3mi Rouvy ride (1h44m, 15.1mph, TSS 52) was not on the schedule. It was well under the 19.0mph pacing target, so it isn't a pacing problem, but it was extra load on a day that called only for an easy run.",
-  "todayRecommendation": "Do the scheduled 3,000yd pool swim: 6 x 200 steady with 15 s rest. Hold every 200 at the same even, controlled effort rather than racing the first one, and add nothing else to the day. Tomorrow's sweet spot ride plus brick is the key session of the week.",
-  "weekProgress": "Week 5 of 20: 119 of 450 TSS (26%), nothing scheduled has been skipped so far. The week is back-loaded as designed, so Thursday's brick, Saturday's long ride and Sunday's long run have to deliver the volume. Nothing extra can substitute for them.",
-  "keyInsight": "Last week's execution drifted from the plan: the Thursday ride and brick run were not logged, only a swim, while the scheduled rest day became a 1h20m ride, so make sure the key sessions get done and the easy days stay easy.",
+  "overallStatus": "On Track",
+  "statusColor": "green",
+  "yesterdayAnalysis": "Analysis temporarily unavailable -- check back tomorrow.",
+  "todayRecommendation": "Today's session already logged: - Pool Swim (swim) | TSS: 25.0 | HR: 112.0 | Distance: 3000yd | Duration: 1h03m",
+  "weekProgress": "Week 5 of 20 -- 144 of 450 TSS (32% complete).",
+  "keyInsight": "108 days to IRONMAN 70.3 Oceanside.",
   "alerts": [
-    "Dec 10 was scheduled as 90 min ride with 2 x 20 min sweet spot plus a 30 min brick run, but only a pool swim is logged. If it was done and not synced, fix the data. If it was skipped, the brick work is behind, and the Dec 15 ride plus run was not a scheduled brick.",
-    "Dec 11 was scheduled as Rest (off feet), but a 20.2mi Rouvy ride (1h20m, TSS 38) was logged. Unscheduled volume undermines recovery before the long weekend.",
-    "Dec 12 long ride was scheduled outdoor for 135 min with nutrition practice and climbs. The logged ride was indoor on Rouvy (2h06m, 16.7mph), so outdoor handling and real-world fueling practice were not confirmed.",
-    "Sleep was inconsistent: score 51 with 6.3h and 0 min REM on Dec 14, 66 with 6.2h on Dec 12. Last night's SpO2 of 0% is a sensor dropout, not a real reading. The readiness engine shows a 67 average against 72 from the nightly scores here, and recovery is the largest limiter.",
-    "Run is the lowest readiness component (72/100) and the long run is stepping up from 9mi to 10mi. No hip notes are logged, so none can be assessed."
+    "Unexpected error generating analysis: Unterminated string starting at: line 18 column 5 (char 2442)"
   ],
   "positives": [
-    "Both long-run sessions are progressing in distance: 9mi on Dec 13 (HR 146, TSS 113), with 10mi scheduled this Sunday. This is the gradual build the hip history calls for.",
-    "Last night's resting HR of 49 is the lowest of the 6 nights listed, and sleep score recovered to 75 at 7.2h.",
-    "Bike readiness is 84/100, with a longest bike session of 112.1mi (200% of race distance). Both Dec 15 bike rides were well under the 19.0mph target, so there is no pacing overshoot."
+    "Training is progressing",
+    "Consistency is key"
   ],
-  "recoveryScore": 6,
+  "recoveryScore": 8,
   "trainingLoadStatus": "Optimal",
   "evidence": [
-    "Readiness engine (overall 79/100, swim 80, bike 84, run 72, recovery 80)",
-    "Intervals.icu planned vs actual for the last 7 days",
-    "Garmin sleep (6 nights listed, scores 51-86)",
-    "Week 5 TSS: 119 of 450 (26%)",
-    "Bike avg speed vs 19.0mph pacing target"
+    "Fallback -- Claude API unavailable"
   ],
   "confidence": {
-    "level": "moderate",
-    "reason": "Seven days of activity and six nights of sleep are available, but the readiness engine's sleep average (67) conflicts with the nightly scores (72), last night's SpO2 is a sensor dropout, and HRV, nutrition logs, hip/pain notes and the pace of the last 3 miles of the long run are not tracked, so I can't confirm whether the Dec 10 session was missed or simply not synced."
+    "level": "low",
+    "reason": "Unexpected error generating analysis: Unterminated string starting at: line 18 column 5 (char 2442)"
   },
-  "athlete_context_considered": [
-    "Active race: Oceanside 70.3 on 2027-04-03, 108 days out",
-    "Build Week 5 of 20 schedule and TSS target",
-    "Bike pacing target of 19.0mph (flat course, hold back)",
-    "Perthes hip history: progressive run load, track hip notes, association not cause",
-    "Continuous running protocol, no walk breaks",
-    "Swim target 0:45 in the ocean",
-    "Bike fit completed ahead of the Sacramento build"
-  ],
-  "race_implications": [
-    "Oceanside needs 1:52 continuous running at 8:33/mi, and run readiness is the weakest component (72/100). The long runs and brick runs are where that gap closes, so don't skip them.",
-    "Brick sessions are the direct rehearsal for running off the bike, and this week's Thursday brick is the next real opportunity after a gap.",
-    "The sub-5:45 goal depends on consistent execution of key sessions. Extra easy volume does not make up for missed quality work."
-  ],
-  "recommended_adjustments": [
-    "Swim today as written, then rest properly. Aim for 7.5+ hours of sleep tonight so Thursday's sweet spot ride and brick run are fresh.",
-    "Treat Thursday's 2 x 20 min sweet spot plus 20 min at 8:45/mi brick run as non-negotiable. If an off day is labeled Rest, keep it fully off.",
-    "Ride outdoors on Saturday for the 150 min nutrition and climbing practice, and log any hip, back or foot sensations after Sunday's 10mi long run so any link to back-to-back load can be tracked."
-  ],
+  "athlete_context_considered": [],
+  "race_implications": [],
+  "recommended_adjustments": [],
   "generatedAt": "2026-12-16",
   "daysToRace": 108,
   "currentWeek": 5,
