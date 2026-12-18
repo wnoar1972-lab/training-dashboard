@@ -655,5 +655,14 @@
     "headline": "A steady, low-intensity 3000 yards that built aerobic base without taxing the system.",
     "analysis": "Your 3000 yards in 63.8 minutes works out to roughly 2:08/100yd, about 7 seconds slower than your 30-day average of 2:01/100yd. Your heart rate stayed controlled, averaging 112 and peaking at just 121, and your Relative Effort of 45 shows this was a light day. A stroke rate of 20.5 strokes/min is relaxed, so there is room to raise your turnover on a day when you want to chase pace. No PRs here, but a session like this is useful recovery volume between harder efforts.",
     "relative_effort": 45.0
+  },
+  {
+    "strava_id": "21388892017",
+    "date": "2026-12-18",
+    "disc": "bike",
+    "title": "ROUVY - IRONMAN 70.3 Oceanside GPX",
+    "headline": "Steady, low-stress ROUVY spin through Oceanside with a pace well ahead of your recent norm.",
+    "analysis": "You covered 21.01 miles in 73.9 minutes, about 3:31/mi overall and quicker than your 30-day bike average of 4:09/mi, while heart rate stayed easy at 114.9 avg and 134 max (relative effort 35). Miles 11-17 were your most consistent block, holding 2:46-3:02 min/mi with HR in a tight 117-122 band, and the late miles 18-21 eased to 3:06-3:31 with HR dropping to 110-115. Some splits look like virtual-course or data artifacts, such as the 1:33 min/mi in mile 4, the 8:10 and 8:11 in miles 2 and 6, and the 0:02 in mile 22, and the 59 RPM average cadence suggests a lot of coasting. Treat this as a smooth aerobic ride, and consider a few higher-cadence efforts next time to build more sustained pedaling.",
+    "relative_effort": 35.0
   }
 ]
