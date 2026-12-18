@@ -2,53 +2,52 @@
   "date": "December 18, 2026",
   "overallStatus": "Needs Attention",
   "statusColor": "yellow",
-  "yesterdayAnalysis": "Thursday's key session was missed: the 90 min ride with 2 x 20 min sweet spot plus the 35 min brick run (20 min at 8:45/mi) shows as a rest day with nothing logged. That was the week's only planned brick and the main quality bike and run-off-the-bike session. Today's 21.0mi Rouvy ride (1h13m, TSS 33, HR 115, 17.1mph) does not look like a make-up, because that TSS and HR don't fit 2 x 20 min at ~195\u2013205 W, and no brick run followed it.",
-  "todayRecommendation": "The planned session, the 1,500yd open water swim (wetsuit, buddy and buoy, sight every 10 strokes) plus 3 T1 reps targeting under 5:00 (2026 was 6:35), is not in the log. The Rouvy ride was not on today's schedule, so do the swim and T1 drill as planned and keep the swim easy. If the ocean or a buddy isn't available, do a pool swim and drill the transition anyway rather than dropping it.",
-  "weekProgress": "Week 5 of 20: 177 of 450 TSS (39%). With the Thursday key session skipped and Friday's planned swim not logged, this week is behind, and Saturday's 150 min ride and Sunday's 10mi run cannot realistically close the whole gap to 450.",
-  "keyInsight": "Skipping the one session that combines sweet-spot bike work with running off the bike is the real cost this week, because run-off-the-bike durability is where your race readiness is weakest (run 71/100).",
+  "yesterdayAnalysis": "Thursday was a miss: no activity was logged against the 90 min ride with 2 x 20 min sweet spot plus the 35 min brick run (20 min at 8:45/mi). That was the week's main midweek quality session and the only brick on the schedule. Sleep scores of 42 (Dec 16) and 48 (Dec 17) may explain a skip, but no reason is logged, and a skipped session is still a skipped session.",
+  "todayRecommendation": "The planned 1,500yd open water swim and T1 drill are not in today's log. The only activity is an unscheduled 21.0mi Rouvy ride (TSS 33.0, 17.1mph, HR 115). If the swim hasn't happened, do it: wetsuit, buddy and buoy, easy, sighting every 10 strokes, then the 3 T1 reps after the swim, aiming for under 5:00 (2026 was 6:35). Don't let the extra spin replace the swim, and don't add more bike volume today.",
+  "weekProgress": "Week 5 of 20: 177 of 450 TSS (39%). It is Friday, Thursday's key brick was skipped, and only Saturday's 150 min ride and Sunday's 10mi run remain. Last weekend's ride and run produced 66 and 113 TSS, so closing the gap to 450 on those two sessions alone is unrealistic.",
+  "keyInsight": "The skipped sweet-spot brick leaves a hole in the week's quality work, and with the run as the weakest discipline (71/100), the weekend long ride and long run need to be executed cleanly rather than inflated to make up TSS.",
   "alerts": [
-    "Thursday's 90 min sweet spot ride and 35 min brick run were not done.",
-    "Today's logged ride (TSS 33, HR 115) was unscheduled and was not a sweet-spot or brick substitute.",
-    "Today's planned open water swim and T1 drill are not in the log.",
-    "Sleep is the readiness limiter: the 7-day average is 63/100 from the sleep log (66 in the readiness engine), with scores of 42 and 48 on Dec 16 and 17 despite 8.2h on Dec 17.",
-    "Sleep data quality: the Dec 15 SpO2 of 0% is a sensor artifact, so ignore it. The 92% readings on Dec 14 and Dec 17 are worth watching.",
-    "Hip guardrail: do not stack a make-up run onto Sunday's 10mi long run, because the run-load jump is an association worth avoiding with the Perthes history."
+    "Thursday's 90 min sweet spot ride plus 35 min brick run was not done, and no reason is logged.",
+    "Today's logged activity (Rouvy bike) does not match the scheduled session (open water swim plus T1 drill), so the swim and T1 work are not confirmed done.",
+    "Sleep is the limiter: 7-day average score is 63/100, with scores of 42 and 48 on Dec 16 and Dec 17.",
+    "Week TSS of 177 of 450 (39%) is behind with only the weekend left. Don't force the gap closed by overreaching on Saturday or Sunday.",
+    "Sunday's long run goes to 10mi after 9mi last week. Keep it continuous and progressive, and log any hip or back notes from back-to-back load. Any such pattern would be an association, not a proven cause."
   ],
   "positives": [
-    "Swims on Dec 14 and Dec 16 were both completed at the full 3000yd.",
-    "The Dec 13 long run was completed at 9.0mi (1h35m, HR 146), and Tuesday's easy run was done at 4.6mi in 44 min.",
-    "The Dec 12 Rouvy Oceanside ride covered 35.3mi at 16.7mph, which holds you below the 19.0mph target and is the longest bike (63% of race distance). Bike readiness is 84/100."
+    "Last weekend's long ride (35.3mi, 2h06m at 16.7mph, TSS 66) was well below the 19.0mph target, which is correct pacing discipline on this course.",
+    "The 9.0mi continuous long run on Dec 13 (1h35m, TSS 113, HR 146) was a solid progressive step toward Sunday's 10mi.",
+    "Both pool swims this week hit the full 3,000yd, and today's ride at 17.1mph and HR 115 was easy and controlled."
   ],
-  "recoveryScore": 6,
+  "recoveryScore": 5,
   "trainingLoadStatus": "Optimal",
   "evidence": [
-    "Readiness engine (overall 80, swim 84, bike 84, run 71, recovery 80)",
+    "Readiness engine (overall 80/100, run 71/100, recovery 80/100)",
+    "Garmin sleep (7-day avg 63/100, last night 82)",
+    "Intervals.icu planned vs actual (Thursday brick missing, Friday discipline mismatch)",
     "Week TSS 177 of 450 (39%)",
-    "Planned vs actual log for Dec 17 and Dec 18",
-    "Sleep log for the last 7 nights (scores, duration, RHR, SpO2)",
-    "Last 7 days of activity (Dec 12 ride, Dec 13 run, swims, Dec 15 run and bike)"
+    "Rouvy ride data (17.1mph, HR 115, TSS 33.0)"
   ],
   "confidence": {
     "level": "moderate",
-    "reason": "Activity and sleep data are current for the week, but there is no HRV, nutrition log, hip pain notes or power data from outdoor rides, no record of why Thursday was skipped, and the Dec 15 SpO2 reading is an obvious sensor error."
+    "reason": "Activity, TSS and sleep data are complete for the week, but there is no reason logged for Thursday's miss, no confirmation of whether today's swim happened, no HRV or nutrition log, and the readiness engine's recovery sleep figure (66) differs from the 7-day average provided (63)."
   },
   "athlete_context_considered": [
-    "Active race: IRONMAN 70.3 Oceanside on 2027-04-03",
-    "Perthes (right hip) guardrail: progressive run load only",
-    "Bike pacing target of 19.0mph on a flat course",
-    "Continuous running with no walk breaks, and chews every 20 min",
-    "T1 target under 5:00 versus 6:35 in 2026",
-    "Bike fit completed ahead of the Sacramento build"
+    "Active race: Oceanside 70.3 on 2027-04-03, 106 days away",
+    "Run build guardrails (progressive long-run load, continuous running, no walk breaks)",
+    "Right hip Perthes history (track hip and back notes, label associations only)",
+    "Bike pacing target of 19.0mph",
+    "T1 target of under 5:00 versus 6:35 in 2026",
+    "Post-bike-fit position and the run fueling fix"
   ],
   "race_implications": [
-    "The sub-5:45 goal needs an 8:33/mi continuous run, and a missed brick makes it harder to build that durability.",
-    "T1 is a free time gain (6:35 down to under 5:00), so don't skip the drill reps.",
-    "Poor sleep cuts into adaptation, so fix it now, before the volume peaks."
+    "Run is the weakest discipline at 71/100 against a continuous 8:33/mi target. Skipped bricks cost the specific work that closes that gap.",
+    "Sub-5:45 needs T1 and T2 time saved, so today's T1 drill matters. Skipping it wastes the cheapest minutes available.",
+    "Chronically poor sleep (7-day avg 63/100) will cap adaptation as long runs and rides get longer."
   ],
   "recommended_adjustments": [
-    "Do today's open water swim and T1 reps. Do not add extra bike or run volume to make up Thursday's TSS.",
-    "Keep Saturday's 150 min ride at controlled effort, well under 19.0mph on the Rouvy/trainer if you ride indoors, and Sunday's 10mi run as written with chews every 20 min.",
-    "Reschedule one brick (sweet-spot ride plus run-off-the-bike) in a coming week, and aim for a consistent bedtime to lift the sleep scores."
+    "Complete the open water swim and 3 T1 reps today, and log T1 times against the 5:00 target.",
+    "Ride Saturday's 150 min at or below 19.0mph with the 3 x 4 min climbs controlled, and practice race fueling. Don't try to make up missed TSS.",
+    "Do not make up Thursday's sweet-spot session in one block. Fold a short brick into next week, and prioritize sleep before Sunday's 10mi run with chews every 20 min."
   ],
   "generatedAt": "2026-12-18",
   "daysToRace": 106,
