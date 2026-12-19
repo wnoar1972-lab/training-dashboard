@@ -655,5 +655,14 @@
     "headline": "Steady, low-stress ROUVY spin through Oceanside with a pace well ahead of your recent norm.",
     "analysis": "You covered 21.01 miles in 73.9 minutes, about 3:31/mi overall and quicker than your 30-day bike average of 4:09/mi, while heart rate stayed easy at 114.9 avg and 134 max (relative effort 35). Miles 11-17 were your most consistent block, holding 2:46-3:02 min/mi with HR in a tight 117-122 band, and the late miles 18-21 eased to 3:06-3:31 with HR dropping to 110-115. Some splits look like virtual-course or data artifacts, such as the 1:33 min/mi in mile 4, the 8:10 and 8:11 in miles 2 and 6, and the 0:02 in mile 22, and the 59 RPM average cadence suggests a lot of coasting. Treat this as a smooth aerobic ride, and consider a few higher-cadence efforts next time to build more sustained pedaling.",
     "relative_effort": 35.0
+  },
+  {
+    "strava_id": "21402418231",
+    "date": "2026-12-19",
+    "disc": "bike",
+    "title": "ROUVY - IRONMAN 70.3 Oceanside GPX",
+    "headline": "Steady Oceanside 70.3 simulation: 56.3 miles in 197.1 minutes, about 35 seconds per mile faster than your usual bike pace.",
+    "analysis": "Your average works out to roughly 3:30/mi, against a 30-day bike average of 4:05/mi. You did it at an average heart rate of 129.1 and a max of just 157, which is a well-controlled aerobic effort, though the relative effort still reached 243 because of the ride's length. The fastest miles were mile 45 (2:01) and mile 39 (2:02). From mile 47 on you held 2:43 to 3:01 per mile as heart rate rose from 135 to the 139-141 range, then touched 148 at mile 54. That is a strong finish. A few slow miles (mile 30 at 8:55 and mile 41 at 7:36) pulled the average down, so smoothing those out is the clearest way to go faster at the same low heart rate. Your average cadence of 57.1 RPM is low, which is worth a look if you want to save your legs for the run.",
+    "relative_effort": 243.0
   }
 ]

@@ -438,5 +438,16 @@
     "avgHR": 115.0,
     "distance": 33813.5,
     "duration": 4434.0
+  },
+  {
+    "date": "2026-12-19",
+    "title": "ROUVY - IRONMAN 70.3 Oceanside GPX",
+    "type": "VirtualR",
+    "disc": "bike",
+    "tss": 97.0,
+    "np": 0,
+    "avgHR": 129.0,
+    "distance": 90605.7,
+    "duration": 11827.0
   }
 ]
