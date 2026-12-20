@@ -655,5 +655,14 @@
     "headline": "Steady Oceanside 70.3 simulation: 56.3 miles in 197.1 minutes, about 35 seconds per mile faster than your usual bike pace.",
     "analysis": "Your average works out to roughly 3:30/mi, against a 30-day bike average of 4:05/mi. You did it at an average heart rate of 129.1 and a max of just 157, which is a well-controlled aerobic effort, though the relative effort still reached 243 because of the ride's length. The fastest miles were mile 45 (2:01) and mile 39 (2:02). From mile 47 on you held 2:43 to 3:01 per mile as heart rate rose from 135 to the 139-141 range, then touched 148 at mile 54. That is a strong finish. A few slow miles (mile 30 at 8:55 and mile 41 at 7:36) pulled the average down, so smoothing those out is the clearest way to go faster at the same low heart rate. Your average cadence of 57.1 RPM is low, which is worth a look if you want to save your legs for the run.",
     "relative_effort": 243.0
+  },
+  {
+    "strava_id": "21413738275",
+    "date": "2026-12-20",
+    "disc": "run",
+    "title": "Morning Run",
+    "headline": "A 10.02-mile grind that earned a big 339 Relative Effort, with every mile slower than your usual 9:26/mi.",
+    "analysis": "Your heart rate climbed from 134 in mile 1 to 165 by mile 5, while pace sat at 11:58-12:13/mi. That suggests early fatigue or drift, since the effort rose faster than the speed. You still found a 10:16 in mile 2 and a strong 10:35 in mile 8, which shows the legs had gear changes. Miles 9 and 10 slowed to 13:54 and 16:04 with heart rate around 151-155, so fueling and a more even start could help hold the pace next time. With 152.4 average HR, a 189 max and 105.2 minutes moving, this was a solid aerobic work session.",
+    "relative_effort": 339.0
   }
 ]

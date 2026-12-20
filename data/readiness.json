@@ -4,7 +4,7 @@
   "race_type": "half_distance_triathlon",
   "current_week": 5,
   "total_weeks": 20,
-  "overall_score": 80,
+  "overall_score": 82,
   "overall_status": "On track",
   "overall_confidence": "moderate",
   "strongest_positive_factor": "bike (88/100): Race-distance exposure: longest bike session is 56.3mi (101% of race distance).",
@@ -42,15 +42,15 @@
       "confidence": "moderate"
     },
     "run": {
-      "score": 70,
+      "score": 78,
       "status": "On track",
-      "top_factor": "Race-distance exposure: longest run session is 9.0mi (69% of race distance).",
-      "top_limiter": "Volume: 322 TSS in the last 28 days vs. an expected ~818 (blended across each week's own target in that window).",
-      "how_to_improve": "Volume is the limiter -- you're averaging ~1.5 run session(s)/week over the last 28 days. Closing that gap toward what's scheduled is the fastest way to raise this score.",
-      "trend": "stable",
+      "top_factor": "Race-distance exposure: longest run session is 10.0mi (76% of race distance).",
+      "top_limiter": "Volume: 460 TSS in the last 28 days vs. an expected ~818 (blended across each week's own target in that window).",
+      "how_to_improve": "Volume is the limiter -- you're averaging ~1.8 run session(s)/week over the last 28 days. Closing that gap toward what's scheduled is the fastest way to raise this score.",
+      "trend": "improving",
       "evidence_window_days": 28,
-      "sessions_in_window": 6,
-      "weeks_observed": 8,
+      "sessions_in_window": 7,
+      "weeks_observed": 9,
       "confidence": "moderate"
     },
     "recovery": {
