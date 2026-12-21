@@ -1,57 +1,54 @@
 {
-  "date": "December 20, 2026",
+  "date": "December 21, 2026",
   "overallStatus": "Needs Attention",
   "statusColor": "yellow",
-  "yesterdayAnalysis": "Yesterday's long ride was a Rouvy trainer ride of the Oceanside GPX: 56.3mi in 3h17m at 17.1mph, TSS 97, HR 129. The 56.3mi matches the race distance, but the schedule called for a 150 min outdoor ride with 3 x 4 min climbs and outdoor nutrition practice. You rode well past the planned duration, and the outdoor and climb elements weren't done as written. 17.1mph is below the 19.0mph target. That is fine for a training ride and not a pacing problem, but virtual speed shouldn't be read as race-pace evidence.",
-  "todayRecommendation": "The 10.0mi long run is already done (1h44m, HR 150, TSS 138), so today is about recovery: eat and hydrate well, walk, do easy mobility, and write down any hip, back or foot notes. I can't verify the last 4 mi at 8:45/mi because no split data was provided, so check those splits before you assume that part was executed.",
-  "weekProgress": "Week 5 of 20: 412 of 450 TSS (92%), with the long ride and long run both done. The TSS total hides gaps, though. The Thursday sweet-spot ride and brick has no logged activity. The Friday ocean swim and T1 drill were replaced by a 21.0mi Rouvy ride, so the swim and transition work were missed.",
-  "keyInsight": "You are hitting the TSS number and the long-session distances, but the specific work that fixes your 2026 weaknesses (brick running, T1 drills, ocean swimming) was skipped this week, and volume doesn't make up for that.",
+  "yesterdayAnalysis": "The 10mi long run was completed (1h44m, HR 150, TSS 138), so the distance target is met. There are no split data, so I can't confirm the last 4 mi were run at the prescribed 8:45/mi, and I can't verify the chews every 20 min either. That run came the day after a 3h17m ride (TSS 97) that was scheduled as 150 min, so it was a heavy back-to-back load for the right hip to absorb.",
+  "todayRecommendation": "Do the scheduled 3,000yd pool swim: 10 x 100 at threshold on 15 s rest, then 4 x 50 fast. Hold the 100s evenly, with the first no faster than the last, and keep the effort controlled given the weekend load and weak sleep.",
+  "weekProgress": "Week 6 of 20: 0 of 470 TSS (0%), which is normal for a Monday with no session skipped yet in this week. The load is back-loaded onto Thursday's ride + brick, Saturday's 165 min ride and Sunday's 10mi run, so the week only works if Monday-Wednesday are done as written.",
+  "keyInsight": "Your bike and run volume is on schedule, but swim work is the gap: the first ocean swim and T1 drill session (Dec 18) was replaced by a Rouvy ride, and sleep is averaging 65/100 going into another big block.",
   "alerts": [
-    "Thursday sweet-spot ride + 35 min brick run: no activity logged. Only 2 bricks completed in the build so far.",
-    "Friday open water swim (first ocean swim of the build) and T1 drill not logged. The T1 target is under 5:00, versus 6:35 in 2026.",
-    "Saturday's ride ran 3h17m against a 150 min plan and was done on the trainer. Followed by a 10mi run the next day, that was a large back-to-back load.",
-    "7-day average sleep score is 63/100, with nights of 42, 48 and 51. This is your main recovery limiter.",
-    "Hip: no pain or mobility notes were provided for the 4.6mi to 10.0mi run jump or the back-to-back long days. Log them. Any pattern would be an association, not a proven cause. If symptoms worsen, talk to your clinician."
+    "Dec 18 scheduled open water swim (1,500yd wetsuit, first ocean swim of the build) plus 3 T1 drills was not done. A 21mi Rouvy ride was logged instead. Both the ocean swim and the T1 drill are still outstanding.",
+    "Sleep: 7-day average is 65/100, with scores of 42 and 48 on Dec 16 and Dec 17 and a 92% SpO2 reading on Dec 17. Sleep is the main limiter on the readiness engine.",
+    "Saturday's long ride was done on Rouvy for 3h17m against a 150 min outdoor prescription. That adds volume and skips real-road practice for nutrition, climbs and bike handling.",
+    "Hip: the long ride followed by the long run on consecutive days is a load pattern to watch. This is an association, not a proven cause. Log any right hip pain or stiffness today, and consult your clinician if symptoms worsen."
   ],
   "positives": [
-    "Long run distance hit the 10.0mi target as a continuous run, with a HR of 150.",
-    "Race-distance bike exposure is in place: 56.3mi, 101% of race distance, in Week 5 of 20.",
-    "Last night's sleep recovered to 79/100 over 8.4h, and the Monday and Wednesday swims (3000yd each) were completed as scheduled."
+    "The 56.3mi Rouvy Oceanside GPX ride at 17.1mph avg is below the 19.0mph pacing target, which is correct discipline on a training ride, and it confirms race-distance bike exposure (readiness bike 86/100).",
+    "The 10mi long run was completed as scheduled, which moves run-distance progression in the right direction (continuous running, no walk breaks).",
+    "The 3,000yd pool swim on Dec 16 was completed as scheduled, and the readiness engine overall is 81/100."
   ],
   "recoveryScore": 6,
   "trainingLoadStatus": "Optimal",
   "evidence": [
-    "Readiness engine (overall 82/100, bike 88/100, run 78/100, recovery 80/100)",
-    "Intervals.icu planned vs actual, Dec 14-20",
-    "Week TSS 412 of 450 (92%)",
-    "Garmin sleep, 7 nights (avg score 63/100)",
-    "Today's Carlsbad run log (10.0mi, 1h44m, HR 150, TSS 138)",
-    "Yesterday's Rouvy ride (56.3mi, 3h17m, 17.1mph)"
+    "Readiness engine (overall 81/100; bike 86, swim 81, run 75, recovery 80)",
+    "Garmin sleep (7-day avg score 65/100; nights of 42 and 48)",
+    "Intervals.icu planned vs actual (Dec 15-20)",
+    "Week 6 TSS: 0 of 470 (0%)",
+    "Rouvy ride logs (avg speed vs 19.0mph target)"
   ],
   "confidence": {
     "level": "moderate",
-    "reason": "A full week of activity and sleep data is available, but there are no run splits (so the 8:45/mi segment can't be verified), no nutrition log, no hip/pain notes and no HRV, and the 0% SpO2 and 0 min REM readings look like sensor gaps."
+    "reason": "Activity and sleep data are current, but there are no run splits, no nutrition log, no HRV, no hip symptom notes, and Dec 15 SpO2 reads 0% (likely a sensor gap), so I can't verify pacing, fueling or hip response."
   },
   "athlete_context_considered": [
-    "Perthes (right hip): progressive run load, back-to-back long days tracked as an association only",
-    "Oceanside 70.3 target of sub-5:45, 104 days out",
-    "Continuous running, no walk breaks",
-    "Bike pacing target of 19.0mph (trainer speed not comparable)",
-    "Completed bike fit: check foot and back comfort on long rides",
-    "T1 under 5:00 goal and 2026 fueling lessons (chews every 20 min)"
+    "Perthes disease, right hip: progressive run load and back-to-back long-ride/long-run association",
+    "Active race: IRONMAN 70.3 Oceanside on 2027-04-03, sub-5:45 goal",
+    "Bike pacing target of 19.0mph (flat course, hold back in training)",
+    "Continuous running with no walk/run, run fueling every 20 min",
+    "Swim target 0:45 ocean and T1 drill goal",
+    "Completed bike fit ahead of the build"
   ],
   "race_implications": [
-    "The run target of 8:33/mi continuous is far from today's 10.0mi long-run effort at HR 150, so the weekly quality segments at 8:45/mi must be executed and verified.",
-    "Skipping brick and T1 work leaves two of the 2026 time-loss areas unaddressed, and the sub-5:45 goal depends on them.",
-    "The ocean swim target of 0:45 needs open-water exposure, and none has been logged in this build."
+    "The ocean swim target of 0:45 and a T1 under 5:00 (2026 was 6:35) need real ocean and wetsuit exposure, so reschedule the missed session this week.",
+    "Fueling practice on long runs needs to be logged, so you arrive at Oceanside with run intake that is automatic."
   ],
   "recommended_adjustments": [
-    "Next week, put one brick (sweet-spot ride plus the 35 min run with 20 min at 8:45/mi) and the ocean swim with T1 drills back in as fixed priorities, and don't replace them with extra trainer volume.",
-    "Keep long rides to their prescribed duration (150 min) and do them outdoors where possible to practice fueling and climbs. Check that the fit change holds for foot and back comfort.",
-    "Protect sleep this week: consistent bedtime and no late sessions, since the 63/100 average is the main recovery limiter. Record hip notes after each long run."
+    "Reschedule the 1,500yd ocean swim with T1 drills this week, with a buddy and buoy. Wednesday is the best slot if conditions allow, in place of or alongside the pool swim.",
+    "Keep Saturday's 165 min ride outdoors at 19.0mph or below, with the 3 x 4 min climbs controlled. Do not repeat a 3h17m indoor ride.",
+    "Protect sleep this week, aiming for a consistent bedtime. Log hip notes after Saturday's ride and Sunday's run, and add the run splits and fueling record for the last 4 mi at 8:45/mi."
   ],
-  "generatedAt": "2026-12-20",
-  "daysToRace": 104,
-  "currentWeek": 5,
+  "generatedAt": "2026-12-21",
+  "daysToRace": 103,
+  "currentWeek": 6,
   "weekPhase": "Build"
 }
