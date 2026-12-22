@@ -2,52 +2,52 @@
   "date": "December 21, 2026",
   "overallStatus": "On Track",
   "statusColor": "green",
-  "yesterdayAnalysis": "The 10.0mi long run was completed as scheduled (1h44m, HR 150, TSS 138), and finishing it a day after the 56.3mi ride is a real durability signal. The data doesn't show whether the last 4 mi hit 8:45/mi or whether chews went in every 20 min, so I can't grade the quality, only the completion. Don't treat it as a clean win until you confirm both.",
-  "todayRecommendation": "Do the scheduled 3,000yd pool swim: 10 x 100 at threshold with 15 s rest, then 4 x 50 fast. Hold the 100s at an even, repeatable pace rather than fading, since this is low-impact work after a weekend of long run and ride load.",
-  "weekProgress": "Week 6 of 20: 0 of 470 TSS, 0%, which is normal for a Monday with nothing skipped yet. The load comes from Thursday's sweet-spot ride and brick, Saturday's 165 min ride and Sunday's 10mi long run, so those sessions need to happen.",
-  "keyInsight": "The bike and run are building well, but the swim is the neglected leg (7 swims in 6 weeks), and last week's first ocean swim and T1 drill were replaced by a trainer ride, so the 0:45 ocean swim target has the least supporting evidence.",
+  "yesterdayAnalysis": "The 10.0mi Carlsbad long run (1h44m, avg HR 150, TSS 138) was completed as scheduled, which is the key run-durability session, and that counts. Splits weren't provided, so I can't confirm the last 4 mi at 8:45/mi were actually run at pace, and there is no record that the chews every 20 min were taken. Treat the pace and fueling parts of the session as unverified until you confirm them.",
+  "todayRecommendation": "Do the planned pool swim: 3,000yd with 10 x 100 at threshold on 15 s rest, then 4 x 50 fast. After last night's 9.6h sleep (score 83), you have no excuse to leave the threshold 100s soft, so hold the same interval pace through all ten.",
+  "weekProgress": "Week 6 of 20: 0 of 470 TSS (0%). That is expected on Monday with nothing skipped yet. The week is back-loaded to Thursday's brick, Saturday's 165 min ride and Sunday's 10mi run, so those three sessions decide whether you hit the target.",
+  "keyInsight": "Bike and long-run volume are on track, but the swim and transition work is being skipped: the first ocean swim and T1 drill (scheduled Dec 18) were replaced by a Rouvy ride, and with only 7 swims in the build, the 0:45 ocean swim target needs that open-water exposure.",
   "alerts": [
-    "Dec 18 was scheduled as the first ocean swim of the build plus T1 drills (target under 5:00). A 21.0mi Rouvy ride was logged instead, so open-water exposure and transition practice are still at zero.",
-    "Only 7 swims in 6 build weeks is thin for a 0:45 ocean swim target. Do not skip today's swim or Wednesday's.",
-    "The Dec 19 long ride was scheduled as outdoor 150 min but was done on Rouvy for 3h17m. Avg speed of 17.1mph is under the 19.0mph target, so pacing discipline is fine, but the ride ran well over the scheduled duration and gave no real outdoor or climbing practice.",
-    "Sleep is the limiter: 7-day average 67/100, with 42 and 48 on Dec 16-17 and a 63 on Dec 19. The last two nights (79, 83) are better. SpO2 read 92% on Dec 17 and 0% on Dec 15, which is likely a sensor gap.",
-    "Hip watch: the 10mi long run came the day after a 56.3mi ride. No hip symptoms are recorded in the data. Log any hip or back notes, and treat any link to back-to-back load as an association only."
+    "Dec 18 open water swim (1,500yd, wetsuit) and the 3-rep T1 drill (target under 5:00) were not done; a 21.0mi Rouvy ride was logged instead. Reschedule the ocean swim and T1 drills this week or next. They are not optional for a sub-5:45.",
+    "Dec 19 long ride was scheduled outdoors for 150 min but done indoors on Rouvy for 3h17m. That is well over the scheduled duration, and indoor riding doesn't cover outdoor handling, terrain or race-day fueling logistics. Pace was 17.1mph, so there is no overpacing concern.",
+    "Sleep is the largest limiter: 7-day avg 67/100, with scores of 42 and 48 on Dec 16-17. The last two nights (79, 83) are a good rebound, but it needs to hold through the holiday week.",
+    "Run readiness is the lowest of the three disciplines at 75/100. Keep progressing long-run load gradually. No hip pain or mobility notes were logged for the 10mi run, so log them today. Any link to long-run or back-to-back run load is an association to watch, not a proven cause."
   ],
   "positives": [
-    "Completed the 10.0mi continuous long run one day after a 56.3mi ride (100% of race distance), which fits a continuous Oceanside run plan.",
-    "Readiness is 81/100 with bike at 86/100, and the longest ride is already at race distance.",
-    "Sleep rebounded to 79 and 83 over the last two nights with RHR at 55-57, and last night's 9.6h included 88 min of deep sleep."
+    "Longest bike session is 56.3mi (101% of race distance), and the Rouvy Oceanside GPX ride gives course-specific exposure. The bike readiness score is 86/100.",
+    "The 10.0mi long run was completed continuously, which fits the no-walk-breaks Oceanside plan.",
+    "Sleep has rebounded to 79 and 83 over the last two nights, and RHR is 55-57 after the long run, in line with the 49-57 range for the week."
   ],
   "recoveryScore": 7,
   "trainingLoadStatus": "Optimal",
   "evidence": [
-    "Readiness engine (overall 81, swim 81, bike 86, run 75, recovery 81)",
-    "Intervals.icu planned vs actual (last 7 days, Dec 18 swim replaced by bike)",
-    "Garmin sleep (7-day avg 67/100, last 7 nights)",
+    "Readiness engine (overall 81/100, bike 86, run 75, swim 81, recovery 81)",
+    "Garmin sleep (7-day avg 67/100; last two nights 79 and 83)",
+    "Planned vs actual, last 7 days (Dec 15-20)",
     "Week 6 TSS status (0 of 470, 0%)",
-    "Activity log (nothing logged today)"
+    "Activity log (nothing logged yet today)"
   ],
   "confidence": {
     "level": "moderate",
-    "reason": "Activity, TSS and sleep data are complete for the last 7 days, but there is no pace split for the last 4 mi of the long run, no fueling log, no hip or pain notes, no HRV, and the SpO2 reading of 0% on Dec 15 looks like a sensor gap."
+    "reason": "Planned vs actual data and sleep are complete for the week, but run splits, the nutrition and chew log, HRV, hip and pain notes, and ocean swim data are not tracked, and optical HR has a known artifact history."
   },
   "athlete_context_considered": [
-    "Active race: IRONMAN 70.3 Oceanside on 2027-04-03, 103 days away, sub-5:45 goal",
-    "Hip history (Perthes, right hip): progressive run load, track symptoms, associations only",
-    "Continuous run protocol (no walk breaks)",
-    "Bike pacing target of 19.0mph (the 17.1mph rides are under target, not a concern)",
-    "Swim target of 0:45 in the ocean, with first ocean swim and T1 drill still undone",
-    "Holiday week, keep it steady"
+    "Active race: Oceanside 70.3 on 2027-04-03 (103 days away)",
+    "Perthes disease (right hip): progressive run load, track hip notes",
+    "Continuous running, no walk/run, for Oceanside",
+    "Bike pacing target 19.0mph on a flat course",
+    "Key fixes: T1/T2 drills, run fueling every 20 min",
+    "Bike fit completed ahead of the build",
+    "Sub-5:45 goal with a 0:45 ocean swim target"
   ],
   "race_implications": [
-    "A 0:45 ocean swim needs open-water and wetsuit exposure, not just pool volume. Without it, the swim is the leg most likely to cost time.",
-    "T1 is still untested since the previous race (target under 5:00 against 6:35), and every drill session skipped makes that gain less likely.",
-    "Completing a 10mi run the day after a race-distance ride is the right durability base for holding 8:33/mi continuous, but the 8:45/mi segment and fueling need to be verified."
+    "A sub-5:45 needs a 0:45 ocean swim and a T1 under 5:00. Neither has been practiced in open water this build, so that gap is the most likely place to lose time.",
+    "The 1:52 continuous run (8:33/mi) depends on the quality segments and fueling in long runs. Confirm that last 4 mi at 8:45/mi and the 20-min chew schedule are actually happening.",
+    "Bike fitness is not the concern. Keep riding at or below 19.0mph in training so the pacing discipline carries into race day."
   ],
   "recommended_adjustments": [
-    "Reschedule the missed ocean swim (1,500yd easy, wetsuit, with buddy and buoy) and T1 drill reps this week, ideally in place of or after Wednesday's pool swim, if ocean conditions allow.",
-    "Do Saturday's 165 min long ride outdoors, with the 3 x 4 min climbs and nutrition practice, and keep it near 19.0mph rather than riding a virtual route.",
-    "Note any hip or back sensations after Sunday's long run, and confirm whether chews went in every 20 min."
+    "Reschedule the open water swim with the T1 drill (3 reps) this week, with a buddy and buoy, or move it to the next available ocean day.",
+    "Do Saturday's 165 min long ride outdoors, with the 3 x 4 min climbs at controlled effort and fueling practice, and keep the average at or below 19.0mph.",
+    "After Sunday's 10mi run, log the last-4-mile pace, chew timing and any hip or back notes so progress can be verified rather than assumed."
   ],
   "generatedAt": "2026-12-21",
   "daysToRace": 103,
