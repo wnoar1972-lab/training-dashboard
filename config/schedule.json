@@ -2503,34 +2503,34 @@
         ]
       },
       "6": {
-        "rest": false,
+        "rest": true,
         "planned": [
           {
-            "disc": "bike",
-            "label": "Outdoor long ride 165 min",
-            "note": "nutrition practice · outdoor · include 3 x 4 min climbs at controlled effort, easy spin down"
+            "disc": "rest",
+            "label": "Travel: wedding",
+            "note": "run if you can · no make-up needed"
           }
         ]
       },
       "0": {
-        "rest": false,
+        "rest": true,
         "planned": [
           {
-            "disc": "run",
-            "label": "Long run 10mi",
-            "note": "continuous · last 4 mi at 8:45/mi · chews every 20 min, practice race fueling"
+            "disc": "rest",
+            "label": "Travel: wedding",
+            "note": "run if you can · no make-up needed"
           }
         ]
       }
     },
     "2026-12-28": {
       "1": {
-        "rest": false,
+        "rest": true,
         "planned": [
           {
-            "disc": "swim",
-            "label": "Pool swim 2,500yd",
-            "note": "main set 10 x 100 at threshold, 15 s rest, then 4 x 50 fast"
+            "disc": "rest",
+            "label": "Travel: wedding",
+            "note": "run if you can · no make-up needed"
           }
         ]
       },
