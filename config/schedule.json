@@ -2493,12 +2493,12 @@
         ]
       },
       "5": {
-        "rest": true,
+        "rest": false,
         "planned": [
           {
-            "disc": "rest",
-            "label": "Rest",
-            "note": "off feet"
+            "disc": "run",
+            "label": "Easy run 4mi",
+            "note": "Christmas · continuous, conversational · no pace target"
           }
         ]
       },
