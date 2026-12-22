@@ -1,14 +1,5 @@
 [
   {
-    "strava_id": "20290744049",
-    "date": "2026-09-22",
-    "disc": "run",
-    "title": "Evening Run",
-    "headline": "A 6.57-mile effort with wildly fluctuating pacing but steady heart rate control through the mid-140s",
-    "analysis": "Your pace swung dramatically from 9:18 to 10:58 per mile across the middle splits, yet you held your average heart rate remarkably steady at 142 bpm throughout\u2014showing good cardiovascular consistency even when the legs weren't cooperating. That abbreviated mile 7 at 6:29 pace suggests you found another gear to finish, and your cadence of 83.5 steps per minute indicates there's room to quicken your turnover for more efficient running. The 140 suffer score reflects honest work across 63.6 minutes of moving time.",
-    "relative_effort": 140.0
-  },
-  {
     "strava_id": "20305199904",
     "date": "2026-09-23",
     "disc": "bike",
@@ -646,5 +637,14 @@
     "headline": "A 10.02-mile grind that earned a big 339 Relative Effort, with every mile slower than your usual 9:26/mi.",
     "analysis": "Your heart rate climbed from 134 in mile 1 to 165 by mile 5, while pace sat at 11:58-12:13/mi. That suggests early fatigue or drift, since the effort rose faster than the speed. You still found a 10:16 in mile 2 and a strong 10:35 in mile 8, which shows the legs had gear changes. Miles 9 and 10 slowed to 13:54 and 16:04 with heart rate around 151-155, so fueling and a more even start could help hold the pace next time. With 152.4 average HR, a 189 max and 105.2 minutes moving, this was a solid aerobic work session.",
     "relative_effort": 339.0
+  },
+  {
+    "strava_id": "21426916422",
+    "date": "2026-12-21",
+    "disc": "swim",
+    "title": "Afternoon Swim",
+    "headline": "Steady 3000-yard swim at an easy, aerobic heart rate",
+    "analysis": "You covered 3000 yards in 61.0 minutes, about 2:02/100yd. That's within a second of your 30-day average of 2:01/100yd, so you held your usual pace. Your average heart rate of 116.9 (max 136.0) shows how controlled the effort was, and a relative effort of 74.0 reflects a solid aerobic session built on duration, not intensity. A stroke rate of 22.6 strokes/min suggests a smooth, long stroke, so this is a good base to build on with a few faster intervals next time.",
+    "relative_effort": 74.0
   }
 ]

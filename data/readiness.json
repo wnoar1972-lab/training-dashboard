@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "calculation_version": "1.0.0",
   "race_type": "half_distance_triathlon",
   "current_week": 6,
@@ -18,10 +18,10 @@
   },
   "scores": {
     "swim": {
-      "score": 81,
+      "score": 84,
       "status": "On track",
       "top_factor": "Race-distance exposure: longest swim session is 3000yd (142% of race distance).",
-      "top_limiter": "Volume: 133 TSS in the last 28 days vs. an expected ~215 (blended across each week's own target in that window).",
+      "top_limiter": "Volume: 145 TSS in the last 28 days vs. an expected ~218 (blended across each week's own target in that window).",
       "how_to_improve": "Volume is the limiter -- you're averaging ~1.2 swim session(s)/week over the last 28 days. Closing that gap toward what's scheduled is the fastest way to raise this score.",
       "trend": "improving",
       "evidence_window_days": 28,
@@ -33,7 +33,7 @@
       "score": 86,
       "status": "Strong",
       "top_factor": "Race-distance exposure: longest bike session is 56.3mi (101% of race distance).",
-      "top_limiter": "Volume: 435 TSS in the last 28 days vs. an expected ~597 (blended across each week's own target in that window).",
+      "top_limiter": "Volume: 435 TSS in the last 28 days vs. an expected ~603 (blended across each week's own target in that window).",
       "how_to_improve": "Volume is the limiter -- you're averaging ~2.5 bike session(s)/week over the last 28 days. Closing that gap toward what's scheduled is the fastest way to raise this score.",
       "trend": "improving",
       "evidence_window_days": 28,
@@ -42,10 +42,10 @@
       "confidence": "moderate"
     },
     "run": {
-      "score": 75,
+      "score": 74,
       "status": "On track",
       "top_factor": "Race-distance exposure: longest run session is 10.0mi (76% of race distance).",
-      "top_limiter": "Volume: 421 TSS in the last 28 days vs. an expected ~845 (blended across each week's own target in that window).",
+      "top_limiter": "Volume: 421 TSS in the last 28 days vs. an expected ~855 (blended across each week's own target in that window).",
       "how_to_improve": "Volume is the limiter -- you're averaging ~1.5 run session(s)/week over the last 28 days. Closing that gap toward what's scheduled is the fastest way to raise this score.",
       "trend": "improving",
       "evidence_window_days": 28,
@@ -59,9 +59,9 @@
       "top_factor": "Resting HR is 53.2 bpm, -0.7 bpm vs. the all-time baseline of 53.9 bpm.",
       "top_limiter": "7-day-avg sleep score is 67/100.",
       "how_to_improve": "Sleep quality is the limiter -- prioritize consistent bed/wake times and duration over the next week or two; this responds faster than most training changes.",
-      "trend": "improving",
+      "trend": "stable",
       "evidence_window_days": 28,
-      "nights_in_window": 29,
+      "nights_in_window": 28,
       "confidence": "moderate",
       "note": "HRV, body battery, and training readiness are not yet ingested from Garmin -- recovery score is based on sleep score, resting HR deviation, and SpO2 only."
     }
