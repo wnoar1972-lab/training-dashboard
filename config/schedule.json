@@ -2535,12 +2535,12 @@
         ]
       },
       "2": {
-        "rest": false,
+        "rest": true,
         "planned": [
           {
-            "disc": "run",
-            "label": "Easy run 40 min",
-            "note": "continuous, conversational · 6 x 20 s strides at end"
+            "disc": "rest",
+            "label": "Travel: back 5 pm",
+            "note": "no workout planned · first session Wed · no make-up needed"
           }
         ]
       },
