@@ -460,5 +460,16 @@
     "avgHR": 119.0,
     "distance": 2743.2,
     "duration": 3645.0
+  },
+  {
+    "date": "2026-12-22",
+    "title": "ROUVY - Snake River Canyon | Wyoming | U",
+    "type": "VirtualR",
+    "disc": "bike",
+    "tss": 49.0,
+    "np": 0,
+    "avgHR": 123.0,
+    "distance": 46060.0,
+    "duration": 5817.0
   }
 ]

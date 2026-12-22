@@ -646,5 +646,14 @@
     "headline": "Steady 3000-yard swim at an easy, aerobic heart rate",
     "analysis": "You covered 3000 yards in 61.0 minutes, about 2:02/100yd. That's within a second of your 30-day average of 2:01/100yd, so you held your usual pace. Your average heart rate of 116.9 (max 136.0) shows how controlled the effort was, and a relative effort of 74.0 reflects a solid aerobic session built on duration, not intensity. A stroke rate of 22.6 strokes/min suggests a smooth, long stroke, so this is a good base to build on with a few faster intervals next time.",
     "relative_effort": 74.0
+  },
+  {
+    "strava_id": "21433464614",
+    "date": "2026-12-22",
+    "disc": "bike",
+    "title": "ROUVY - Snake River Canyon | Wyoming | USA",
+    "headline": "A steady, low-heart-rate 28.62-mile ROUVY ride through Snake River Canyon that finished with your fastest mile of the day.",
+    "analysis": "You held an average heart rate of 122.8 (max 151.0) over 96.9 minutes, which earned a Relative Effort of 80.0, and most miles landed in a tight 3:00-3:35/mi band, faster than your 30-day average of 4:02/mi. Mile 1 (4:58/mi at 98.9 HR) was a gentle warm-up, mile 9 (5:12/mi) and mile 26 (4:18/mi) were likely easy-pedaling or stopped moments, and you closed with a 2:18/mi final mile at 126.4 HR, showing strong legs at the end. Your average cadence of 57.3 RPM is on the low side, so mixing in some higher-cadence work could help you spin more efficiently next time.",
+    "relative_effort": 80.0
   }
 ]
