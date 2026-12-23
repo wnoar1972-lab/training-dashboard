@@ -463,6 +463,17 @@
   },
   {
     "date": "2026-12-22",
+    "title": "Carlsbad Running",
+    "type": "Run",
+    "disc": "run",
+    "tss": 43.0,
+    "np": 0,
+    "avgHR": 138.0,
+    "distance": 7547.4,
+    "duration": 2721.0
+  },
+  {
+    "date": "2026-12-22",
     "title": "ROUVY - Snake River Canyon | Wyoming | U",
     "type": "VirtualR",
     "disc": "bike",
