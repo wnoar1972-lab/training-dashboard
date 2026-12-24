@@ -646,5 +646,14 @@
     "headline": "A steady 3000-yard aerobic swim at low heart rate and a relaxed stroke rate.",
     "analysis": "You covered 3000 yards in 64.8 minutes, which works out to about 2:10/100yd, roughly 6 seconds slower than your 30-day average of 2:04/100yd. That fits the heart rate data: your average of 113 and max of only 124 show you stayed well within easy aerobic effort, and the Relative Effort of 52 is moderate for a swim this long. A stroke rate of 21.1 strokes/min suggests long, unhurried strokes, so this was a good volume session for building endurance. Next time, try a few faster 100s inside a swim like this to nudge your pace back toward 2:04.",
     "relative_effort": 52.0
+  },
+  {
+    "strava_id": "21458501485",
+    "date": "2026-12-24",
+    "disc": "bike",
+    "title": "ROUVY - Gatehouse of fleet Creetown loop SW Scotland",
+    "headline": "A rolling ROUVY loop through SW Scotland that mixed steep climbing with fast descents over 20.1 miles.",
+    "analysis": "Your pace swung widely across the course. Mile 12 was the hardest effort at 11:12 min/mi with the highest average HR of 138.6, and the max HR hit 158. Then you flew through mile 13 at 1:33 min/mi and held 2:07 to 2:30 min/mi through miles 5 to 8, with HR easing to 116-122. The overall pace of about 4:12/mi was a touch slower than your 30-day average of 4:03/mi, but 84.5 minutes at an average HR of 125.9 earned a Relative Effort of 85. Your average cadence of 55.1 RPM is low, so working on a smoother, higher spin on the climbs could help keep the effort efficient.",
+    "relative_effort": 85.0
   }
 ]

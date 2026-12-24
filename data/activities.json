@@ -482,5 +482,16 @@
     "avgHR": 114.0,
     "distance": 2743.2,
     "duration": 3875.0
+  },
+  {
+    "date": "2026-12-24",
+    "title": "ROUVY - Gatehouse of fleet Creetown loop",
+    "type": "VirtualR",
+    "disc": "bike",
+    "tss": 38.0,
+    "np": 0,
+    "avgHR": 126.0,
+    "distance": 32339.7,
+    "duration": 5069.0
   }
 ]
