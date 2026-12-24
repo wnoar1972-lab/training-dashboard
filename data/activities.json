@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-10-24",
-    "title": "ROUVY - Cape Point | Cape Town | South A",
-    "type": "VirtualR",
-    "disc": "bike",
-    "tss": 30.0,
-    "np": 0,
-    "avgHR": 108.0,
-    "distance": 27700.1,
-    "duration": 4247.0
-  },
-  {
     "date": "2026-10-25",
     "title": "Oceanside Running",
     "type": "Run",
@@ -482,5 +471,16 @@
     "avgHR": 123.0,
     "distance": 46060.0,
     "duration": 5817.0
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Pool Swim",
+    "type": "Swim",
+    "disc": "swim",
+    "tss": 27.0,
+    "np": 0,
+    "avgHR": 114.0,
+    "distance": 2743.2,
+    "duration": 3875.0
   }
 ]

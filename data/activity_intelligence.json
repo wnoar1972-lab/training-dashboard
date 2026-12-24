@@ -1,14 +1,5 @@
 [
   {
-    "strava_id": "20318583318",
-    "date": "2026-09-24",
-    "disc": "swim",
-    "title": "Afternoon Swim",
-    "headline": "Solid aerobic foundation work over 2800 yards at a controlled intensity",
-    "analysis": "You spent just under an hour in the water maintaining a heart rate average of 106 bpm, which stayed comfortably aerobic with a max of only 121 bpm. Your stroke rate of 21.1 strokes per minute suggests you're focusing on efficiency and distance per stroke rather than turnover. With a suffer score of just 31, this session was all about building base endurance without digging deep\u2014smart training compared to your recent 2:10/100yd average pace.",
-    "relative_effort": 31.0
-  },
-  {
     "strava_id": "20338709152",
     "date": "2026-09-25",
     "disc": "swim",
@@ -646,5 +637,14 @@
     "headline": "You covered 4.69 miles at about a 9:46/mi average, just a touch off your 30-day pace of 9:35/mi, and finished with a 7:09 final split.",
     "analysis": "Your heart rate stayed controlled, averaging 140.3 and peaking at 155, which produced a relative effort of 94. Mile 1 (18:58, avg HR 131.7) was clearly a very easy start or included stopped time. Miles 2 and 3 then settled into a matching 10:54 as HR rose from 136 to 145. Mile 4 slowed to 11:50 with HR holding near 146, so that stretch was probably the toughest. You still found a 7:09 on the final split at 144 avg HR, which shows you had plenty left to finish strong.",
     "relative_effort": 94.0
+  },
+  {
+    "strava_id": "21449697767",
+    "date": "2026-12-23",
+    "disc": "swim",
+    "title": "Afternoon Swim",
+    "headline": "A steady 3000-yard aerobic swim at low heart rate and a relaxed stroke rate.",
+    "analysis": "You covered 3000 yards in 64.8 minutes, which works out to about 2:10/100yd, roughly 6 seconds slower than your 30-day average of 2:04/100yd. That fits the heart rate data: your average of 113 and max of only 124 show you stayed well within easy aerobic effort, and the Relative Effort of 52 is moderate for a swim this long. A stroke rate of 21.1 strokes/min suggests long, unhurried strokes, so this was a good volume session for building endurance. Next time, try a few faster 100s inside a swim like this to nudge your pace back toward 2:04.",
+    "relative_effort": 52.0
   }
 ]
