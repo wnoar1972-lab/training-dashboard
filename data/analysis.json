@@ -2,49 +2,51 @@
   "date": "December 25, 2026",
   "overallStatus": "Needs Attention",
   "statusColor": "yellow",
-  "yesterdayAnalysis": "Thursday's key session was not executed as written. The plan was 90 min outdoors with 2 x 20 min sweet spot (~195\u2013205 W) plus a 40 min brick run with 20 min at 8:45/mi. What got logged was a 1h24m Rouvy ride at 38 TSS and 126 avg HR, which reads as easy aerobic riding rather than sweet spot, and there is no brick run. The 14.3 mph average is not a pacing concern, but this was a missed quality day, not a successful one. Power data for the ride wasn't provided, so the sweet spot miss is inferred from TSS and HR.",
-  "todayRecommendation": "Run the planned 4 easy continuous miles, conversational with no pace target, and don't add distance or intensity to make up for Thursday. Note any right-hip or back stiffness afterward, since this follows a 10-mile long run and several run/bike days this week.",
-  "weekProgress": "Week 6 of 20: 189 of 470 TSS (40%). Saturday and Sunday are wedding travel with no make-up planned, so the week will finish well short of target. The cause is the missed Thursday sweet spot and brick, and it is acceptable in a holiday week only if it stays a one-off.",
-  "keyInsight": "Sleep is the limiter right now, and a holiday week with a gutted key bike/brick session is how a 20-week build starts to slip, so protect sleep and get back to quality work next week instead of chasing lost TSS.",
+  "yesterdayAnalysis": "Thursday was the key session of the week, and it was not executed. The plan was a 90 min ride with 2 x 20 min sweet spot (~195\u2013205 W) plus a 40 min brick run. You logged a 1h24m Rouvy ride (20.1mi, 14.3mph avg, HR 126, TSS 38) and no brick run. That TSS and HR are endurance-spin numbers, not sweet spot, so the quality work was almost certainly skipped or heavily diluted. The 14.3mph is not a pacing problem, but it is not the session that was prescribed.",
+  "todayRecommendation": "Run the planned 4mi Christmas easy run: continuous, conversational, no pace target. Do not add miles or pace to make up Thursday's brick, and keep it genuinely easy given the 61 sleep score and the recent 10mi long run.",
+  "weekProgress": "Week 6 of 20: 189 of 470 TSS (40%). It is Friday with 2 days left, one a short easy run and the rest travel, so the target will not be reached. The shortfall comes mainly from the missed sweet spot ride and brick, not just a back-loaded schedule.",
+  "keyInsight": "The one quality bike/brick session of the week was missed, and brick-run durability is the weakest link for a run target of 8:33/mi, so do not let the holiday week turn into a pattern.",
   "alerts": [
-    "Thursday's 2 x 20 min sweet spot and 40 min brick run were not completed as prescribed (38 TSS ride, no run logged).",
-    "Week 6 TSS is 189 of 470 (40%) and the remaining days (travel, easy run) can't realistically close the gap. Do not cram make-up work.",
-    "Last night's sleep score was 48 despite 10.4h, and the last three nights have trended down (64, 62, 48). The 7-day average is 66/100.",
-    "Run readiness (72/100) is the weakest discipline, and no hip or back pain notes were provided to confirm the Perthes-side load picture."
+    "Thursday's 2 x 20 min sweet spot and 40 min brick run were not completed (ride TSS 38, no run logged).",
+    "Week 6 of 20 is at 189 of 470 TSS (40%) with only an easy 4mi run and travel days left; the target will be missed.",
+    "Sleep quality is the main limiter: the 7-day average is 66/100, and Dec 24 scored 48 despite 10.4h in bed.",
+    "Do not cram the missed brick into the weekend or compress run load; hip history favors progressive run loading."
   ],
   "positives": [
-    "Longest bike session is 56.3mi (101% of race distance), the strongest readiness factor at 88/100.",
-    "Dec 20 long run of 10.0mi was completed continuously, supporting the no-walk-breaks plan for Oceanside.",
-    "Both 3,000yd swims (Dec 21 and Dec 23) were completed, and swim readiness is 88/100."
+    "Last weekend's Oceanside GPX ride covered 56.3mi (101% of race distance) at 17.1mph, a controlled pace below the 19.0mph target.",
+    "The 10mi long run on Dec 20 (TSS 138, HR 150) was completed with fueling practice, and the Dec 22 easy run (4.7mi in 45min) was done as scheduled.",
+    "Both 3,000yd swims were completed on schedule, and resting HR is stable at 55\u201357 with SpO2 at 94\u201397%."
   ],
-  "recoveryScore": 5,
+  "recoveryScore": 6,
   "trainingLoadStatus": "Optimal",
   "evidence": [
-    "Readiness engine (overall 82, swim 88, bike 88, run 72, recovery 80)",
-    "Intervals.icu planned vs actual (Dec 24 ride vs scheduled sweet spot + brick)",
+    "Readiness engine (overall 82/100, run 72/100, recovery 80/100)",
+    "Intervals.icu planned vs actual (Thursday ride and brick)",
     "Week TSS 189 of 470 (40%)",
-    "Garmin sleep, last 6 nights (score 48 on Dec 24, 7-day avg 66)",
-    "Last 7 days of activity log (Dec 19 to Dec 24)"
+    "Garmin sleep (7-day avg score 66, RHR 55\u201357, SpO2 95.6%)",
+    "Last 7 days training log"
   ],
   "confidence": {
     "level": "moderate",
-    "reason": "Activity and sleep data are current, but there is no power or interval detail for Thursday's ride, no HRV, no nutrition log, no hip/back symptom notes, and only 6 nights of sleep were provided."
+    "reason": "The week's sessions and sleep data are complete, but there is no HRV or nutrition log, no interval or power breakdown for Thursday's ride (inferred from TSS 38 and HR 126), and nothing logged yet today."
   },
   "athlete_context_considered": [
-    "Perthes disease, right hip: avoid abrupt run-load increases and track symptoms",
-    "Active race: IRONMAN 70.3 Oceanside on 2027-04-03 (99 days away)",
-    "Walk/run protocol: continuous running, no scheduled walks",
-    "Bike pacing target of 19.0 mph (Thursday's ride was well below it, so no overpacing issue)",
-    "Holiday and wedding travel week with no make-up planned"
+    "Active race: Oceanside 70.3 on 2027-04-03 (99 days away)",
+    "Perthes disease, right hip: no abrupt run-load increases, track hip notes",
+    "Continuous running, no walk breaks at Oceanside",
+    "Bike pacing target 19.0mph (no power meter on the road bike)",
+    "Run target 8:33/mi (1:52) versus the 2026 run of 9:09/mi",
+    "Holiday and wedding travel week"
   ],
   "race_implications": [
-    "Sub-5:45 depends on a 2:57 bike and then an 8:33/mi continuous run, and the 20 min at 8:45/mi brick is the session that rehearses that. One missed brick is minor, but repeated misses would be a real gap.",
-    "Poor sleep (7-day avg 66/100) limits how well the build can be absorbed, especially run durability with the hip constraint."
+    "Sub-5:45 needs a run about 7 minutes faster than 2026 (1:52 vs 1:59:35), and running well off the bike is what the missed brick trains.",
+    "Only 3 bricks have been completed in this build so far, so each skipped one matters more.",
+    "Bike fitness looks race-ready (56.3mi ride, bike readiness 88/100), so the priority is run durability and sleep, not more bike volume."
   ],
   "recommended_adjustments": [
-    "Keep today to the 4 easy miles and skip any make-up volume. Run on the weekend only if it feels easy and travel allows.",
-    "Rebook the sweet spot and brick-run work into the next training week rather than stacking it onto this one.",
-    "Prioritize sleep over the weekend, and log any hip or back stiffness after today's run."
+    "Run today's 4mi easy with no pace target, and note any right hip or back sensations.",
+    "Do not make up Thursday's sweet spot and brick during the wedding travel days; move a brick into next week's plan instead of stacking it on top of normal load.",
+    "Prioritize sleep over the travel weekend, since quality is the limiter (Dec 24 scored 48 after 10.4h)."
   ],
   "generatedAt": "2026-12-25",
   "daysToRace": 99,
