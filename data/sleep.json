@@ -1,46 +1,5 @@
 [
   {
-    "date": "2026-10-26",
-    "score": 50,
-    "total": 7.7,
-    "deep": 106,
-    "rem": 74,
-    "spo2": 95.0,
-    "rhr": 55,
-    "stress": 35.0,
-    "contributors": {
-      "totalDuration": {
-        "value": null,
-        "rating": "Excellent"
-      },
-      "stress": {
-        "value": null,
-        "rating": "Poor"
-      },
-      "awakeCount": {
-        "value": null,
-        "rating": "Good"
-      },
-      "remPercentage": {
-        "value": 16,
-        "rating": "Fair"
-      },
-      "restlessness": {
-        "value": null,
-        "rating": "Good"
-      },
-      "lightPercentage": {
-        "value": 61,
-        "rating": "Good"
-      },
-      "deepPercentage": {
-        "value": 23,
-        "rating": "Excellent"
-      }
-    },
-    "quality": "Poor"
-  },
-  {
     "date": "2026-10-27",
     "score": 81,
     "total": 7.8,
