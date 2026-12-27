@@ -2,51 +2,53 @@
   "date": "December 27, 2026",
   "overallStatus": "Needs Attention",
   "statusColor": "yellow",
-  "yesterdayAnalysis": "Yesterday was a rest day with nothing logged, which matches the 'run if you can, no make-up needed' travel label, so it is not a miss on its own. The problem is the run before it: Friday's 4mi Christmas easy run has no activity logged. Thursday's key session was also under-delivered: the 90 min ride with 2 x 20 min sweet spot logged 1h24m, TSS 38, avg HR 126, and no brick run followed.",
-  "todayRecommendation": "Today is a wedding travel day with 'run if you can, no make-up needed'. Last night's sleep score was 39 (5.8h, 14 min REM, RHR 58 against 47 the night before), so an easy, continuous, conversational run is fine if it's convenient, and skipping it is also fine. Do not turn it into a catch-up session.",
-  "weekProgress": "Week 6 of 20: 189 of 470 TSS (40%). With no days left in the week, it will finish well short of target. That is not just back-loading: the Thursday sweet spot and brick run and the Friday run were not completed as written.",
-  "keyInsight": "A planned holiday week still has to deliver the key session; Thursday's sweet-spot ride (TSS 38) and brick run did not happen, and the 40% week is a real shortfall, not a back-loading artifact.",
+  "yesterdayAnalysis": "Yesterday was a rest day with nothing logged. The schedule said 'run if you can, no make-up needed', so nothing was missed. The real gap is earlier in the week. Thursday's 90-min sweet-spot ride plus 40-min brick run came back as a 1h24m Rouvy ride at 14.3mph avg, TSS 38, HR 126, with no brick run logged. That doesn't look like 2 x 20 min at 88-93% FTP, though the log has no power data to confirm it. Friday's 4mi Christmas run was also not logged.",
+  "todayRecommendation": "The planned session is the optional wedding-travel run. Last night's sleep was poor (score 39, 5.8h, REM 14 min, RHR 58 vs 47 the night before), so run only if you feel fine: continuous, conversational, short, no pace target. Skipping is also acceptable, and there is no make-up work.",
+  "weekProgress": "Week 6 of 20: 189 of 470 TSS (40%), and no days remain, so the week will finish well short of target. Swims (2 of 2) and the Tuesday run were done, but the Thursday key session was underdelivered and the Friday run was missed.",
+  "keyInsight": "The holiday week is ending with the quality bike session and the brick both unexecuted. Run is already your lowest readiness area (72/100), so don't let this become a pattern, and don't try to cram the lost work into next week.",
   "alerts": [
-    "Week 6 of 20 finishes at 189 of 470 TSS (40%); the shortfall is concrete, not just timing.",
-    "Thursday: the 2 x 20 min sweet spot ride at 195-205 W does not look like it happened. TSS 38 and HR 126 over 1h24m look like endurance riding, though no power data was provided to confirm. The 40 min brick run was not logged.",
-    "Friday's 4mi Christmas easy run has no activity logged.",
-    "Sleep is poor: last night scored 39 (5.8h, 14 min REM), RHR was 58 against 47 the previous night, and the 7-day average is 62/100.",
-    "Run is the lowest readiness discipline at 72/100, and this week added only one run (4.7mi) toward the 8:33/mi continuous goal."
+    "Week 6 finishes at 189 of 470 TSS (40%) with no days left. This is a genuine shortfall, not just back-loading.",
+    "Thursday sweet-spot ride + brick: ride was 1h24m at 14.3mph avg, TSS 38, HR 126, and the 40-min brick run was not logged.",
+    "Friday 4mi Christmas run not logged. Only one run (Tuesday, 4.7mi) was logged this week.",
+    "Last night's sleep: score 39, 5.8h, REM 14 min, RHR 58 (47 on 12/26). The 7-day average is 62/100, so recovery is your limiter.",
+    "Sleep has been inconsistent across the week (scores 83, 64, 62, 48, 61, 74, 39). Holiday travel is the likely factor."
   ],
   "positives": [
-    "Both 3,000yd swims were completed as written (Mon TSS 32, Wed TSS 27), so swim consistency held through the holiday week.",
-    "The Tuesday 45 min easy run (4.7mi) was done, and so was an extra 28.6mi Rouvy ride at 17.7mph, well under the 19.0mph pacing target. There is no pacing-discipline concern.",
-    "Bike readiness is 83/100 with a longest ride of 56.3mi (101% of race distance), and 0 nights were below 92% SpO2."
+    "Both scheduled 3,000yd pool swims were completed (12/21 and 12/23).",
+    "Tuesday's easy run was completed at 4.7mi in 45min, HR 138, a controlled aerobic effort.",
+    "Readiness engine shows bike at 83/100, with a longest bike session of 56.3mi (101% of race distance).",
+    "No nights below 92% SpO2 (7-day avg 95.4%)."
   ],
   "recoveryScore": 4,
   "trainingLoadStatus": "Fresh",
   "evidence": [
-    "Readiness engine (overall 79/100, bike 83, run 72, recovery 80)",
-    "Garmin sleep (last 7 nights, 2026-12-27 score 39)",
-    "Intervals.icu planned vs actual (last 7 days)",
-    "Week TSS: 189 of 470 (40%)",
-    "Brick log (3 completed in build)"
+    "Readiness engine (overall 79/100; swim 80, bike 83, run 72, recovery 80)",
+    "Garmin sleep (last 7 nights, 7-day avg 62/100; the engine's 64 predates last night)",
+    "Intervals.icu planned vs actual (Week 6 TSS 189 of 470)",
+    "Last 7 days of activity log with Scheduled-that-day labels",
+    "Today's log (nothing logged yet)"
   ],
   "confidence": {
     "level": "moderate",
-    "reason": "Seven days of activity and sleep data are available, but there is no power data on the Thursday ride, no HRV or nutrition log, and no hip/pain notes for this week, and the engine's sleep average (64) differs slightly from the sleep log's 7-day average (62)."
+    "reason": "Activity, TSS and sleep data are complete for the week, but there is no power data on Thursday's ride to confirm whether the sweet-spot intervals were done, and HRV, nutrition and a reason for the missed sessions are not tracked."
   },
   "athlete_context_considered": [
-    "Perthes hip history: no abrupt run-load increases, so no make-up running",
-    "Active race: Oceanside 70.3 on 2027-04-03, 97 days away",
-    "Continuous running protocol: no walk breaks",
-    "Bike pacing target of 19.0mph (trainer speeds are not comparable)",
-    "Holiday week with travel and weddings",
-    "Sub-5:45 goal with an 8:33/mi continuous run target"
+    "Active race: IRONMAN 70.3 Oceanside, 97 days away, sub-5:45 goal",
+    "Week 6 of 20 holiday week, 'keep it steady' focus",
+    "Perthes disease (right hip): build run load progressively, no abrupt jumps",
+    "Run is the lowest readiness area (72/100) with a continuous 8:33/mi target",
+    "Bike pacing target 19.0mph; Rouvy speeds are below target and not a pacing concern",
+    "TRT clinician-managed (3x weekly), with sleep and recovery tracked",
+    "Optional wedding-travel run, no make-up required"
   ],
   "race_implications": [
-    "One light holiday week at 97 days out will not decide the race, but a repeated pattern of skipped key bike and brick sessions would hurt a run goal of 8:33/mi continuous.",
-    "Run is the limiter (72/100) and the race goal depends on it, so run consistency matters more than bike volume right now."
+    "A single light holiday week won't derail an Oceanside build 97 days out, but the run at 72/100 can't absorb many more missed run sessions if you want to hold 8:33/mi continuous.",
+    "Poor sleep (7-day avg 62) is the factor most likely to limit adaptation in the coming weeks, more than lost TSS."
   ],
   "recommended_adjustments": [
-    "Do not make up the missed sweet spot ride, brick run or Friday run by stacking them. Resume the plan Monday and keep run load progressive for the right hip.",
-    "Prioritize sleep over the next few nights; if the poor sleep repeats and RHR stays elevated, ease the first session back.",
-    "Log any hip or back discomfort from travel and any running this weekend, so any association with load can be tracked."
+    "Do not make up the missed Thursday brick or Friday run. Resume the normal Week 7 schedule and rebuild run frequency progressively, given the right-hip history.",
+    "Prioritize sleep after travel: consistent bedtime and wake time for the next several nights. If RHR stays elevated above the high-40s/mid-50s baseline, keep the first sessions easy.",
+    "Next sweet-spot ride: do it on the trainer, where watts are available, so the intervals can be verified against the 195-205 W target."
   ],
   "generatedAt": "2026-12-27",
   "daysToRace": 97,
