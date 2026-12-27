@@ -2417,5 +2417,46 @@
       }
     },
     "quality": "Fair"
+  },
+  {
+    "date": "2026-12-27",
+    "score": 39,
+    "total": 5.8,
+    "deep": 89,
+    "rem": 14,
+    "spo2": 95.0,
+    "rhr": 58,
+    "stress": 46.0,
+    "contributors": {
+      "totalDuration": {
+        "value": null,
+        "rating": "Fair"
+      },
+      "stress": {
+        "value": null,
+        "rating": "Poor"
+      },
+      "awakeCount": {
+        "value": null,
+        "rating": "Poor"
+      },
+      "remPercentage": {
+        "value": 4,
+        "rating": "Poor"
+      },
+      "restlessness": {
+        "value": null,
+        "rating": "Poor"
+      },
+      "lightPercentage": {
+        "value": 70,
+        "rating": "Fair"
+      },
+      "deepPercentage": {
+        "value": 26,
+        "rating": "Excellent"
+      }
+    },
+    "quality": "Poor"
   }
 ]
