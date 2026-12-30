@@ -460,5 +460,16 @@
     "avgHR": 126.0,
     "distance": 32339.7,
     "duration": 5069.0
+  },
+  {
+    "date": "2026-12-30",
+    "title": "ROUVY - Castell de Castells | Spain",
+    "type": "VirtualR",
+    "disc": "bike",
+    "tss": 39.0,
+    "np": 0,
+    "avgHR": 130.0,
+    "distance": 28500.0,
+    "duration": 3510.0
   }
 ]

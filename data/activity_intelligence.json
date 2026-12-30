@@ -601,5 +601,14 @@
     "headline": "A rolling ROUVY loop through SW Scotland that mixed steep climbing with fast descents over 20.1 miles.",
     "analysis": "Your pace swung widely across the course. Mile 12 was the hardest effort at 11:12 min/mi with the highest average HR of 138.6, and the max HR hit 158. Then you flew through mile 13 at 1:33 min/mi and held 2:07 to 2:30 min/mi through miles 5 to 8, with HR easing to 116-122. The overall pace of about 4:12/mi was a touch slower than your 30-day average of 4:03/mi, but 84.5 minutes at an average HR of 125.9 earned a Relative Effort of 85. Your average cadence of 55.1 RPM is low, so working on a smoother, higher spin on the climbs could help keep the effort efficient.",
     "relative_effort": 85.0
+  },
+  {
+    "strava_id": "21522964508",
+    "date": "2026-12-30",
+    "disc": "bike",
+    "title": "ROUVY - Castell de Castells | Spain",
+    "headline": "A patient climb followed by a blistering second half made this ROUVY ride a fast one.",
+    "analysis": "You covered 17.71 miles in 58.5 minutes, which works out to roughly 3:18/mi and is well ahead of your 30-day bike average of 4:02/mi. Miles 4-9 were steady work at 4:00-4:24 min/mi (mile 7 slowed to 6:16 min/mi) with heart rate climbing from 116 to about 142. Then miles 10-18 turned fast, from 2:29 min/mi down to 1:25 min/mi at the end, likely on descending terrain, while heart rate stayed around 121-150 and peaked at 159. Average cadence was 65 RPM, so spinning a bit higher on the climbs could be a good next focus. The relative effort of 73 shows a solid but manageable session.",
+    "relative_effort": 73.0
   }
 ]
