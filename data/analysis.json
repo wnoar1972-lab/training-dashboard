@@ -1,54 +1,56 @@
 {
-  "date": "December 29, 2026",
+  "date": "December 30, 2026",
   "overallStatus": "Needs Attention",
   "statusColor": "yellow",
-  "yesterdayAnalysis": "Yesterday was a rest day with nothing logged, which matches the travel/wedding schedule. The run was optional with no make-up needed, so nothing was missed. The real gap is the last session before the travel stretch: the Dec 24 ride was scheduled as 90 min with 2 x 20 min sweet spot plus a 40 min brick run. The log shows 1h24m, TSS 38.0, avg HR 126.0, and no brick run. That reads as an easy endurance spin, not a sweet-spot day, and the brick was skipped entirely.",
-  "todayRecommendation": "No workout is planned today (travel, back at 5 pm), so don't add one or try to make up the Dec 24 brick. Use the day to rehydrate, eat properly, and get to bed early so Wednesday's 2,500yd pool swim (6 x 200 steady, 15 s rest) starts on a rested body.",
-  "weekProgress": "Week 7 of 20 is at 0 of 430 TSS (0%). That is expected on a Tuesday with Monday and Tuesday scheduled as travel and nothing skipped. The week is won or lost Thursday through Sunday: the sweet-spot brick, the 135 min Saturday ride, and the 9mi Sunday run.",
-  "keyInsight": "Recovery is the limiter right now: sleep was poor and erratic through the holiday stretch, and the one quality bike/brick session was diluted, so the Thursday to Sunday block is where this week gets done.",
+  "yesterdayAnalysis": "Yesterday (12/29) was a rest day with no activities logged. That matches the schedule (travel back at 5 pm, no workout planned, no make-up needed), so nothing was missed. The only session in the last 7 days is the 12/24 Rouvy ride (1h24m, 20.1mi, TSS 38.0, avg HR 126). Against its own label (90 min ride, 2 x 20 min sweet spot at ~195-205 W, then a 40 min brick run), it ran 6 minutes short. The TSS and HR are well below what two sweet-spot blocks should produce, and no brick run is logged, so I'm grading it as an incomplete session. The 14.3mph average is not a pacing concern; it's far under the 19.0mph target and this was a trainer ride.",
+  "todayRecommendation": "Do the planned pool swim today: 2,500yd with the main set of 6 x 200 steady on 15 s rest. Hold even splits across all six 200s and don't try to make up for the light last week.",
+  "weekProgress": "Week 7 of 20 is at 0 of 430 TSS (0%). That is not behind yet, because nothing scheduled was skipped (Mon and Tue were travel with no make-up). The target now depends on Thursday's brick, Saturday's 135 min ride and Sunday's 9mi long run all being completed as written.",
+  "keyInsight": "Training volume has been very light since 12/24, with one underdelivered session logged and no runs, so the priority is to restart consistency this week without cramming, especially on the run side, where the readiness score is lowest (68/100) and the hip history calls for progressive loading.",
   "alerts": [
-    "Dec 24 key session under-delivered: TSS 38.0 and HR 126.0 against a 2 x 20 min sweet-spot brief, and no brick run logged.",
-    "Sleep is poor: 12/27 scored 39 (5.8h, REM 14 min, RHR 58) after a 74-score night with RHR 47 the night before. The 5 nights listed average well below where you want to be heading into a quality block.",
-    "No run logged in the last 7 days, and run is the lowest readiness discipline (68/100). Sunday's 9mi long run follows a Thursday brick run and a Saturday 135 min ride. Build run load progressively and track right-hip notes as an association with this sequence, not a proven cause.",
-    "Sleep score data is inconsistent: the readiness engine cites a 7-day average of 63/100, while the logged nights give 57/100, and last night's sleep is not in the data."
+    "Last 7 days show only one logged workout (12/24 ride, TSS 38.0), and that session was short and low-intensity relative to its 2 x 20 min sweet spot plan.",
+    "No brick run logged for 12/24. The completed-brick list (11/10, 12/15, 12/22) doesn't include it.",
+    "Sleep is the main limiter: the 7-day average sleep score is 56/100 in the sleep log (the readiness engine shows 64/100). 12/27 was 39 with 5.8h, only 14 min REM and RHR 58, versus RHR 47 on 12/26.",
+    "No run logged in the last 7 days, and Sunday's 9mi long run with the last 3 mi at 8:45/mi is the next big run load. Keep the hip history in mind (Perthes, right hip). Track any hip or back pain as an association with load, not a proven cause, and have it reviewed by a clinician if symptoms worsen.",
+    "Sleep data covers only 4 nights (12/24-12/27); 12/28 and 12/29 are missing."
   ],
   "positives": [
-    "Dec 23 swim was executed as written: 3000yd in 1h04m on the scheduled 6 x 200 session.",
-    "Bike is the strongest discipline (82/100), with a longest ride of 56.3mi (101% of race distance).",
-    "Overall readiness is 77/100 (On track) with 95 days to Oceanside, and this is a step-down week, so there is room to reset."
+    "Readiness engine still reads 77/100 (On track), with bike strongest at 82/100. The longest bike session is 56.3mi (101% of race distance).",
+    "Swim readiness is 80/100 and recovery 80/100, a solid base for today's swim.",
+    "The schedule gaps were planned travel days, not skipped sessions, so there is no accumulated missed-workout debt this week."
   ],
   "recoveryScore": 5,
   "trainingLoadStatus": "Fresh",
   "evidence": [
     "Readiness engine (overall 77/100; swim 80, bike 82, run 68, recovery 80)",
-    "Garmin sleep (5 nights logged, 12/23-12/27; 12/28 missing)",
-    "Intervals.icu planned vs actual (Dec 23 swim, Dec 24 ride)",
-    "Week TSS 0 of 430 (0%), Week 7 of 20 schedule",
-    "Activity log: nothing logged Dec 25-29"
+    "Garmin sleep log (12/24-12/27; 7-day average score 56/100, 12/27 score 39)",
+    "Planned vs actual: 12/24 Rouvy ride vs its scheduled sweet-spot brick",
+    "Week 7 TSS: 0 of 430 (0%)",
+    "Completed brick history (11/10, 12/15, 12/22)",
+    "Today's activity log: nothing logged yet"
   ],
   "confidence": {
     "level": "moderate",
-    "reason": "Activity and sleep data cover the week, but last night's sleep is missing, the 7-day sleep average conflicts between sources (63 vs 57), the Dec 24 ride shows Rouvy trainer speed and no power data, and HRV, nutrition, and hip-symptom logs are not available."
+    "reason": "Only 4 nights of sleep are logged (12/28-12/29 missing), the sleep log (56/100) and readiness engine (64/100) disagree on the 7-day average, only one activity appears in the last 7 days, and HRV, nutrition logs and hip or pain notes aren't tracked here."
   },
   "athlete_context_considered": [
-    "Active race: Oceanside 70.3 on 2027-04-03 (95 days out)",
-    "Perthes disease, right hip: progressive run-load guardrail and back-to-back/long-ride association tracking",
-    "Continuous running protocol (no walk breaks) from the Dec 7 build",
-    "Bike pacing target 19.0mph (Dec 24 ride was a Rouvy session at 14.3mph, so no overpacing concern)",
-    "TRT 3x weekly (clinician-managed), no data suggesting a change",
-    "Completed bike fit ahead of the build"
+    "Active race: IRONMAN 70.3 Oceanside (94 days away), goal sub-5:45",
+    "Hip history (Perthes, right hip): progressive run-load guardrail",
+    "Continuous running protocol, no walk breaks",
+    "Bike pacing target of 19.0mph (trainer ride well below it, so no overpacing concern)",
+    "Week 7 of 20 step-down schedule and travel days with no make-up",
+    "Bike fit completed ahead of the build"
   ],
   "race_implications": [
-    "Sub-5:45 depends on the run (target 1:52 at 8:33/mi continuous), and run is the weakest area at 68/100 with no run logged in the last 7 days.",
-    "Skipped brick runs matter: only 3 bricks are completed in the build, and the Dec 24 brick was not done. Thursday's brick run is the next chance to practice running off the bike."
+    "The Oceanside goal needs the 1:52 continuous run (8:33/mi), and run is the lowest readiness area at 68/100. Consistent weekly running matters more than any single session.",
+    "One light week at 94 days out is recoverable. A pattern of truncated key sessions, like the 12/24 brick, is what would put sub-5:45 at risk."
   ],
   "recommended_adjustments": [
-    "Protect sleep tonight and tomorrow night. Aim for a consistent bedtime and cut late-evening alcohol and screens, because Thursday's sweet-spot work and Saturday's 135 min ride need you rested.",
-    "Thursday: do the 2 x 20 min sweet-spot intervals at the prescribed effort (about 195-205 W on the trainer, or HR/RPE outdoors) and complete the 35 min brick run. Do not let it drift to an easy spin as on Dec 24.",
-    "Keep Sunday's 9mi long run continuous, with the last 3 mi at 8:45/mi and chews every 20 min. If the right hip is sore or mobility feels off after Saturday's ride, shorten or ease the run and consult your clinician if symptoms persist."
+    "Do not stack missed volume onto Thursday or the weekend. Run the schedule as written: Thursday brick, Saturday 135 min ride, Sunday 9mi long run.",
+    "Protect sleep tonight and tomorrow night, since a low sleep score going into Thursday's 2 x 20 min sweet spot plus brick run will blunt the session. If the Thursday brick run is flat or the hip or back feels off, keep it controlled and note it.",
+    "Log hip and back notes after Thursday's brick run and before Sunday's 9mi long run. If hip symptoms worsen, have a clinician review them before adding more run load."
   ],
-  "generatedAt": "2026-12-29",
-  "daysToRace": 95,
+  "generatedAt": "2026-12-30",
+  "daysToRace": 94,
   "currentWeek": 7,
   "weekPhase": "Build"
 }
