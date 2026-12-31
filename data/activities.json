@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-10-31",
-    "title": "Carlsbad Running",
-    "type": "Run",
-    "disc": "run",
-    "tss": 31.0,
-    "np": 0,
-    "avgHR": 134.0,
-    "distance": 5710.8,
-    "duration": 2242.0
-  },
-  {
     "date": "2026-11-02",
     "title": "ROUVY - \u00c9guilly-sous-Bois to Cl\u00e9rey | Fr",
     "type": "VirtualR",
