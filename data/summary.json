@@ -1,15 +1,15 @@
 {
   "overall": {
-    "lastUpdated": "January 01, 2027",
-    "totalActs": 42,
+    "lastUpdated": "January 02, 2027",
+    "totalActs": 41,
     "avgBikeNP": 0,
     "currentWeek": 7,
     "weeksComplete": 5,
-    "daysToRace": 92,
+    "daysToRace": 91,
     "totalSwimTSS": 232,
-    "totalBikeTSS": 801,
+    "totalBikeTSS": 749,
     "totalRunTSS": 733,
-    "totalBikeSessions": 18,
+    "totalBikeSessions": 17,
     "totalSwimSessions": 9,
     "totalRunSessions": 14
   },
